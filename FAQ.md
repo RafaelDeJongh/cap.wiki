@@ -36,7 +36,7 @@ Please do not post bug reports when you're opted into the Developers version of 
   
 4. If it still doesn't work then try downloading our addon via our Github Repository to make sure it’s not a problem with the steam workshop version.
   
-5. If all of the above things don’t help resolve your problem, then please redirect yourself to the [Steam Support Forum](http://steamcommunity.com/sharedfiles/filedetails/discussions/180077636)
+5. If all of the above things don’t help resolve your problem, then please redirect yourself to the [Steam Support Forum](http://steamcommunity.com/sharedfiles/filedetails/discussions/180077636).
 
 #### I received the following error message: "The addon version file is corrupt." What should I do?
 
