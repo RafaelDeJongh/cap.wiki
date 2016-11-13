@@ -6,18 +6,12 @@ This section contains documentation about Wiremod input and outputs on CAP devic
 
 ### Categories:
 
-[Wiremod Information](wiremod/): information about wiremod inputs and outputs on CAP devices.
-  
-[Expression2 Functions](expression2/): information about wiremod expression2 CAP functions.
-  
-[Expression2 Chips](expression2-chips/): information about wiremod expression2 CAP chips.
-  
-[Starfall Functions](starfall/): information about starfall CAP functions.
-  
-[Internal lua hooks/functions/variables](lua-hooks/): information about internal CAP lua hooks for server owners and addon developers.
-  
-[CAP Error Codes](error-codes/): information about all cap Error Codes what can happens if something wrong.
-  
+[Wiremod Information](wiremod/): information about wiremod inputs and outputs on CAP devices.  
+[Expression2 Functions](expression2/): information about wiremod expression2 CAP functions.  
+[Expression2 Chips](expression2-chips/): information about wiremod expression2 CAP chips.  
+[Starfall Functions](starfall/): information about starfall CAP functions.  
+[Internal lua hooks/functions/variables](lua-hooks/): information about internal CAP lua hooks for server owners and addon developers.  
+[CAP Error Codes](error-codes/): information about all cap Error Codes what can happens if something wrong.  
 [How to translate CAP](how-to-translate-cap/): information about how to translate CAP to your language.
 
 * * *
