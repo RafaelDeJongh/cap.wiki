@@ -15,15 +15,15 @@
 * [Atlantis City DHD](#atlantis-city-dhd)
 * [Concept Art DHD](#concept-art-dhd)
 
-**[Dialling Formula and Other Stargate Features](#dialling-formula-and-other-stargate-features)**
+**[Dialling Formula and Other Stargate Features](#dialling-formula-and-other-stargate-features**
 * [Dialling Formula](#group-system-dialling-formula)
 * [Wormhole Jump](#wormhole-jump)
-* [Damaged Stargates](#desgate)
+* [Damaged Stargates](#damaged-chevrons-or-dhds)
 
-**[Ring Technology](#rt)**
-* [Ancient Rings](#ar)
-* [Goa&#8217;uld Rings](#gr)
-* [Ori Rings](#or)
+**[Ring Technology](#ring-technology)**
+* [Ancient Rings](#ancient-rings)
+* [Goa&#8217;uld Rings](#goauld-rings)
+* [Ori Rings](#ori-rings)
 
 * * *
 
