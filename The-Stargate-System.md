@@ -15,7 +15,7 @@
 * [Atlantis City DHD](#atlantis-city-dhd)
 * [Concept Art DHD](#concept-art-dhd)
 
-**[Dialling Formula and Other Stargate Features](#dialling-formula-and-other-stargate-features**
+**[Dialling Formula and Other Stargate Features](#dialling-formula-and-other-stargate-features)**
 * [Dialling Formula](#group-system-dialling-formula)
 * [Wormhole Jump](#wormhole-jump)
 * [Damaged Stargates](#damaged-chevrons-or-dhds)
