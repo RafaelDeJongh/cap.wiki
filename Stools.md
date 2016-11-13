@@ -44,7 +44,9 @@
 
 * * *
 
-_**Energy: These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!</span> If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
+## Energy:
+
+_**These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!</span> If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
 
 * * *
 <a name="asuran_zpm_hub"></a>
@@ -84,7 +86,9 @@ A ZPM, which can be put into a ZPM hub. Provides massive amounts of energy.
 
 * * *
 
-_**Ramps: A ramp can be chosen from a selection of Ramps in the STools menu. A Stargate or Ring device (and in some cases a DHD or Ring Panel) can be placed onto these to give them a nicer look and feel more like Stargate**_ 
+## Ramps:
+
+_**A ramp can be chosen from a selection of Ramps in the STools menu. A Stargate or Ring device (and in some cases a DHD or Ring Panel) can be placed onto these to give them a nicer look and feel more like Stargate**_ 
 
 * * *
 <a name="anim_ramps"></a>
@@ -236,7 +240,9 @@ As seen on Stargate Atlantis, the thing from the bottom of the wraith dart, suck
 
 * * *
 
-_**Weapons These are a selection of weapons from stargate for use in Gmod Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
+## Weapons:
+
+_**These are a selection of weapons from Stargate for use in Gmod items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
 
 * * *
 <a name="ashen_weapon"></a>
