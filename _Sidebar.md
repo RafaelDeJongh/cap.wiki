@@ -10,3 +10,4 @@
 * [Extra](Extras/)
 * [FAQ](FAQ/)
 * [Documentation](Documentation/)
+ * [Wiremod Information](Wiremod/)
