@@ -2,7 +2,7 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
 
 ### Contents:
 
-* [AG-3](ag-3)
+* [AG-3](#ag-3)
 * Asgard Beam Weapon
 * Asuran Gate Weapon & Satellite
 * Dakara Superweapon
