@@ -24,7 +24,7 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
 
 
 
-<a id="ag-3" /></a>
+<hr id="ag-3" />
 
 ### AG-3 Satellite:<a id="ag-3" /></a>
 
