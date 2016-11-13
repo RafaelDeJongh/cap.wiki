@@ -22,7 +22,7 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
 * Tollan Ion Cannon
 
 
-### AG-3 Satellite:[](#ag-3)
+### AG-3 Satellite:<a name="ag-3"></a>
 
 
 <div>
