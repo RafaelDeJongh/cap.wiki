@@ -14,6 +14,6 @@
  * [Expression2 Functions](Expression2-Functions/)
  * [Expression2 Chips](Expression2-chips/)
  * [Starfall Functions](Starfall-Functions/)
- * [Internal lua hooks/functions/variables](Lua-hooks/)
+ * [Internal lua](Lua-hooks/)
  * [CAP Error Codes](Error-codes/) 
  * [How to translate CAP](How-to-translate-cap/)
