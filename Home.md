@@ -10,25 +10,25 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 
 ### Categories:
 
-[Stargate Teleportation Systems](the-stargate-system/): The different teleportation technology with their control systems.
+[Stargate Teleportation Systems](Stargate-Teleportation-Systems/): The different teleportation technology with their control systems.
   
-[Vehicles](vehicles/): The most known vehicles seen in Stargate, like the Puddle Jumper and the Death Glider, all of which are pilotable and  have different functions and control systems.
+[The Vehicles](The-Vehicles/): The most known vehicles seen in Stargate, like the Puddle Jumper and the Death Glider, all of which are pilotable and  have different functions and control systems.
   
-[Weapon Devices](weapons/): The weapon systems found in Stargate. From the small Aschen defence systems, to the powerful Dakara Superweapon.
+[Weapon Devices](Weapon-Devices/): The weapon systems found in Stargate. From the small Aschen defence systems, to the powerful Dakara Superweapon.
   
-[Player Weapons](player-weapons/): The Scripted Weapons such as the famous staff weapon & zat&#8217;nik&#8217;tel.
+[Player Weapons](Player-Weapons/): The Scripted Weapons such as the famous staff weapon & zat&#8217;nik&#8217;tel.
   
-[Misc Weapons](misc-weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld personal shield.
+[Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld personal shield.
   
-[STools](stools/): All kinds of tools that are useful for creating contraptions or that can be used together with the Stargates.
+[STools](Stools/): All kinds of tools that are useful for creating contraptions or that can be used together with the Stargates.
   
-[Misc](miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.
+[Misc](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.
   
-[Extra](extras/): Extra Features and Information.
+[Extra](Extras/): Extra Features and Information.
   
-[FAQ](faq/): Frequently Asked Questions about the Carter&#8217;s Addon Pack.
+[FAQ](FAQ/): Frequently Asked Questions about the Carter&#8217;s Addon Pack.
   
-[Documentation](doc/): Documentation about the Carter&#8217;s Addon Pack wiremod functions, intenal lua hooks etc.
+[Documentation](Documentation/): Documentation about the Carter&#8217;s Addon Pack wiremod functions, intenal lua hooks etc.
 
 * * *
 
