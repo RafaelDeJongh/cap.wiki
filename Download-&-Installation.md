@@ -1,3 +1,5 @@
+### Contents
+
 *   [Introduction](#introduction)
 *   [Carters Addon Pack Install](#install)
     *   [Steam Workshop](#workshop)
@@ -7,7 +9,6 @@
     *   [GitHub](#wiremodgithub)
 *   [Spacebuild](#spacebuild)
 *   [Sidenotes](#sidenotes)
-*   [Multi-Lanuage Support](#support)
 
 ## Carters Addon Pack Installation
 
@@ -23,7 +24,7 @@ Then simply press the button labeled "Subscribe to All" located under the descri
 
 You now have successfully installed the Carter Addons Pack. But don&#8217;t get too hasty as you still require the wiremod addon. More information about this addon can be found in the Wiremod section below.
 
-Sidenote: For some Linux Distro users the fonts via Workshop still does not work, so for those they still require to download and install them system-wide manually. These fonts can be downloaded from: <a class="bb_link" href="https://steamcommunity.com/linkfilter/?url=https://github.com/RafaelDeJongh/cap_fonts" target="_blank" rel="noreferrer">https://github.com/RafaelDeJongh/cap_fonts</a>
+**Sidenote:** For some Linux Distro users the fonts via Workshop still does not work, so for those they still require to download and install them system-wide manually. These fonts can be downloaded from: <a class="bb_link" href="https://steamcommunity.com/linkfilter/?url=https://github.com/RafaelDeJongh/cap_fonts" target="_blank" rel="noreferrer">https://github.com/RafaelDeJongh/cap_fonts</a>
 
 ### GitHub
 
@@ -87,7 +88,3 @@ Spacebuild Enhancement Pack: <a href="https://github.com/SnakeSVx/sbep" target=
   * The Group System Addon IS MERGED WITH CAP therefore it is NOT REQUIRED.
   * If you do install either of the above mentioned addons IT WILL CAUSE ERRORS AND BREAKS IN CARTERSPACK.
   * This pack **WILL NOT** work on older versions of Garry&#8217;s Mod. If you would like more information about this, visit our FAQ page found here: <a href="http://sg-carterpack.com/wiki/faq/#oldgm" target="_blank">http://sg-carterpack.com/wiki/faq</a>
-
-## Multi-Language Support
-
-Support and information is available in various different languages located in the forum: [multi-language-support](http://sg-carterpack.com/forums/forum/support/multi-language-support/)
