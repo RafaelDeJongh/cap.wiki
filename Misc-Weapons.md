@@ -3,28 +3,28 @@ Ranging from things like the Jumper or Kino Remote to things like the Sodan Cloa
 
 ### Contents
 
-*   [AVG](#avg)
-*   [Atanik Armband](#aa)
-*   [Garage Door Opener](#gdo)
-*   [Goa’uld Mobile DHD](#gm)
-*   [Jumper Remote](#jr)
-*   [Kino Remote](#kr)
-*   [Life Signs Detector](#lsd)
-*   [MALP Remote](#mr)
-*   [Nox Hands](#nh)
-*   [Personal Shield](#ps)
-*   [Ring Caller](#rc)
-*   [Sodan Cloak](#sc)
+*   [AVG](#avg--stargate-virus-swep)
+*   [Atanik Armband](#atanik-armband)
+*   [Garage Door Opener](#garage-door-opener-gdo)
+*   [Goa’uld Mobile DHD](#goauld-mobile-dhd)
+*   [Jumper Remote](#jumper-remote)
+*   [Kino Remote](#kino-remote)
+*   [Life Signs Detector](#life-sign-detector)
+*   [MALP Remote](#malp-remote)
+*   [Nox Hands](#nox-hands)
+*   [Personal Shield](#personal-shield)
+*   [Ring Caller](#ring-caller)
+*   [Sodan Cloak](#sodan-cloak)
 
 * * *
 
 #### AVG – Stargate Virus SWEP:
 
-The Stargate Virus was created by Dr. Jay Felger disable targeted gates by scrambling the DHD arrangement, just like pressing an F on a keyboard and getting a G. This means also that it can receive an inbound wormhole, but cannot dial out.
+The Stargate Virus was created by Dr. Jay Felger disable targeted gates by scrambling the DHD arrangement, just like pressing F on a keyboard but receiving a G. This means also that it can receive an inbound wormhole, but cannot dial out.
 
 After the test to target a gate on a Baal controlled world, Baal modified the virus to disable the entire gate network by transmitting the virus through the stargate updates, having the most to gain, because of his large fleets. Carter and Felger went to the gate they had infected, and disabled the virus.
 
-In-Game, you must place it on a gate and it will stop the gate from dialing out, but can still receive an incoming wormhole. It will also turn invisible when placed on the gate and you have moved away.
+In-Game, you must place it on a gate and it will stop the gate from dialing out, but can still receive an incoming wormhole. It will also turn invisible when placed on the gate.
 
 Controls
 Left Click – Place Virus Chip On Gate
@@ -36,7 +36,7 @@ E – Retrieve Virus Chip (when placed on gate)
 
 The atanik armband is a weapon of sorts. It is attached to the wearer's arm and largely enhances the users strength and speed, thus they eat more to supplement the energy needed for the enhancements.
 
-In game, this weapon grants faster speed, 200 suit power and higher jumping. The weapon also has a punch, but only works when an NPC is on front of you.
+In game, this weapon grants faster speed, 200 suit power and higher jumping. The weapon also kicks a punch, but only works when an NPC is on front of you.
 
 Controls:
 Sprint (SHIFT) – Enhanced Sprint
@@ -149,7 +149,7 @@ Left Click – Turn On
 
 #### Ring Caller:
 
-Calls the Rings.
+Calls the closest rings.
 
 Controls:
 Left Click – Dial Nearest Rings
