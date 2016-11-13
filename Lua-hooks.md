@@ -18,7 +18,7 @@ In this section you will find information about internal CAP lua hooks, special 
 
 ### Internal CAP lua hooks
 
-This hooks was created for control some actions of some cap devices. Most hooks should return false for disable action, or return nil. You should never return true in hooks, or this will break all other hooks after call your hook. For example this code will not allow to kill admins by naquadah nuke:
+This hooks was created to control the actions of CAP devices. Most hooks should return FALSE for disabled actions, or return NIL. You should never return TRUE in hooks, or this will break all other hooks after it calls your hook. For example this code will prevent you to kill admins by Naquadah Bomb:
 
 > `-- this calls before kill player by ply:Kill() function hook.Add("StarGate.GateNuke.KillPlayer","GateNuke.Admins",function(ply) if (IsValid(ply) and ply:IsAdmin()) then return false end end)`
 
