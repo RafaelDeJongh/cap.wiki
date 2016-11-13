@@ -26,8 +26,10 @@ After the test to target a gate on a Baal controlled world, Baal modified the vi
 
 In-Game, you must place it on a gate and it will stop the gate from dialing out, but can still receive an incoming wormhole. It will also turn invisible when placed on the gate.
 
-Controls
+Controls:
+
 Left Click – Place Virus Chip On Gate
+
 E – Retrieve Virus Chip (when placed on gate)
 
 * * *
@@ -39,8 +41,11 @@ The atanik armband is a weapon of sorts. It is attached to the wearer's arm and 
 In game, this weapon grants faster speed, 200 suit power and higher jumping. The weapon also kicks a punch, but only works when an NPC is on front of you.
 
 Controls:
+
 Sprint (SHIFT) – Enhanced Sprint
+
 Jump (Space) – Higher Jump
+
 Left Click (with NPC in front) – Punch (usually one hit kill)
 
 * * *
@@ -70,7 +75,9 @@ It can start a Dialing in any usual way, but don’t forget to take it back off 
 In-Game, it will get put on the gate and act as a DHD.
 
 Controls:
+
 Left Click – Place on Stargate and Bring up Dialing Menu
+
 E – Take back off gate (when placed on gate)
 
 * * *
@@ -81,8 +88,11 @@ This is the Jumper Remote, the Stargate equivalent of a car remote.
 It can be used for securing your parked jumper.
 
 Controls:
+
 Left Click – Cloak Vehicle
+
 Right Click – Open Back Door
+
 Reload – Remote Self Destruct
 
 * * *
@@ -94,8 +104,11 @@ This is the Ancient equivalent of a smartphone.
 In Gmod it has 3 functions: Controlling the Kino, Opening Stargate Dial Menu, Opening Ring Dial Menu.
 
 Controls:
+
 Left Click – Activate Current Setting
+
 Right Click – Change Setting
+
 Reload (when using kino control view) – Toggle Zoom
 
 * * *
@@ -115,9 +128,13 @@ Simply whip it out, and you can see every living thing around you.
 The MALP remote is just a remote control, like for a toy car, but for a MALP.
 
 Controls:
+
 Left Click – Control MALP
+
 W; S; A; D – Moves MALP Forward; Backward; Left; Right (while in control of MALP)
+
 1 – MALP Camera
+
 Arrows – Moves MALP Camera (while in MALP camera view)
 
 * * *
@@ -127,7 +144,9 @@ Arrows – Moves MALP Camera (while in MALP camera view)
 Become a Nox and use your hands to heal a friend, or activate a Stargate. The Nox Hand Stargate activation does not use a kawoosh.
 
 Controls:
+
 Left Click – Open Stargate Dial Menu
+
 Right Click – Heal Friend (on multiplayer)
 
 * * *
@@ -143,6 +162,7 @@ Turn it off, and let it recharge before you get back into battle.
 Though this device protects you from incoming fire, you are not invincible, as you can still drown, or suffocate.
 
 Controls:
+
 Left Click – Turn On
 
 * * *
@@ -152,7 +172,9 @@ Left Click – Turn On
 Calls the closest rings.
 
 Controls:
+
 Left Click – Dial Nearest Rings
+
 Right Click – Open Ring Dial Menu
 
 * * *
@@ -163,4 +185,8 @@ A device built by the Sodan, most likely a copy of tech from the Ancients.
 
 When activated, this device renders one invisible.
 
-In-game, Left Click – Cloak; Right Click – Uncloak.
+Controls: 
+
+Left Click – Cloak
+
+Right Click – Uncloak
