@@ -1,4 +1,6 @@
-In this section you will find information about internal CAP lua hooks, special functions and variables. This can be useful for server owners and addon developers. _Right now this section is under construction._
+In this section you will find information about internal CAP lua hooks, special functions and variables. This can be useful for server owners and addon developers. 
+
+**_This section is under construction._**
 
 * * *
 
