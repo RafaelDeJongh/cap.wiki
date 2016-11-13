@@ -1,6 +1,6 @@
 # Stargate Carter Pack Documentation
 
-This section contains documentation about Wiremod input and outputs on CAP devices, Wire Expression2 functions and internal cap lua hooks for server owners and addon developers. 
+This section contains documentation about specific Addon problems & errors, How to translate the Addon, Wiremod input and outputs on CAP devices, Wire Expression2 functions and internal cap lua hooks for server owners and addon developers. 
 
 * * *
 
