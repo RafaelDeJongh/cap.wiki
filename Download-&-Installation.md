@@ -71,6 +71,6 @@ Spacebuild Enhancement Pack: [https://github.com/SnakeSVx/sbep](https://github.
 ## Sidenotes
 
   * This addon NO LONGER REQUIRES the Avons Stargate Pack!
-  * The Group System Addon IS MERGED WITH CAP therefore it is NOT REQUIRED.!
-  * If you do install either of the above mentioned addons IT WILL CAUSE ERRORS!
+  * The Group System Addon IS MERGED WITH CAP therefore it is **NOT REQUIRED**!
+  * If you do install either of the above mentioned addons then **THEY WILL CONFLICT**!
   * This pack **WILL NOT** work on older versions of Garry's Mod!
