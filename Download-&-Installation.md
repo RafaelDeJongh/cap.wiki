@@ -18,7 +18,7 @@ After the great summer of 2013 we brought CAP slowly but in its entirety to the 
 
 ### Steam Workshop
 
-The only thing you have to do with the Steam Workshop Version of the Carter Addons Pack is go to the Steam Workshop Collection which can be found here: [http://steamcommunity.com/sharedfiles/filedetails/?id=180077636](http://steamcommunity.com/sharedfiles/filedetails/?id=180077636)
+The only thing you have to do with the Steam Workshop Version of the Carter Addons Pack is go to the Steam Workshop Collection which can be found here: [filedetails/?id=180077636](http://steamcommunity.com/sharedfiles/filedetails/?id=180077636)
 
 Then simply press the button labeled "Subscribe to All" located under the description to subscribe to the entire collection.
 
