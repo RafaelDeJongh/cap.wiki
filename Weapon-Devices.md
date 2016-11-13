@@ -148,3 +148,45 @@ To fire the Ori Beam Weapon, first make sure that sufficient power is being chan
 ***
 
 ### Ori Satellite:
+
+The Ori Satellite is a satellite sporting extremely powerful shield, an Ori Beam Weapon and target acquisition equipment.
+
+To use it, either touch a chair and use Left-Click to fire and Right-Click to activate the shield, or use wire, as usual!
+
+To control the Ori Satellite with wire, wire “Fire” and “Active” on the Ori Satellite to the “1” on a Target Finder and “Entity” on the satellite to the “Entity” on the Target Finder for automatic firing mode, or “Vector” on the satellite to “Vector” on a GPS and “Fire” and “Active” to buttons or anything you like to fire at a specific location.
+
+***
+
+### Shaped Charge (Directional Bomb):
+
+The shaped charge is designed to deliver an energy burst into a stargate, sufficient to overload the gate and divert the wormhole to another address. You need to get close enough to set the charge a short distance from the stargate and trigger the explosion.
+
+***
+
+### Ship Railgun:
+
+The Ship Railgun is used on most Tau’ri ships to combat fighter craft and various targets on capital ships such as Wraith Dart bays to cause secondary explosions. It is a point defence weapon that fires solid matter at extreme velocities.
+
+To use the Ship Railgun, simply touch a chair to it and use Left-Click to fire, or use wire.
+
+To wire-control the Ship Railgun, wire “Fire” and “Active” on the Ship Railgun to the “1” on a Target Finder and “Entity” on the Railgun to “Entity” on the Target Finder for automatic firing mode. Likewise, wire “Vector” on the Railgun to “Vector” on a GPS and “Fire” and “Active” to some buttons or anything.
+
+***
+
+### Stationary Staff Weapon:
+
+The Stationary Staff Weapon is used by the Goa’uld as support weapons for their Jaffa. It fires a high power energy blast, much like that of a staff weapon but more powerful.
+
+To use the Stationary Staff Weapon, press Use while standing behind the weapon itself.
+
+To control the weapon, move the mouse around to move the weapon itself. In order to fire the weapon, one must first press Right-Click to open the Staff’s nozzle, then press Left-Click to fire.
+
+***
+
+### Tollan Ion Cannon:
+
+The Tollan Ion Cannon was a weapon used by the Tollan, an advanced race of humans. They had the capability to penetrate Goa’uld mothership shields and destroy an Hata’k in only a few shots before Anubis developed stronger shields using ascended knowledge.
+
+To use the Tollan Ion Cannon, either touch a chair to it and use Left-Click to fire, or use wire.
+
+To control the Tollan Ion cannon with wire, wire “Fire” and “Active” to the “1” on a Target Finder and “Entity” on the cannon to the “Entity” on the Target Finder for automatic firing mode, or “Vector” on the cannon to “Vector” on a GPS and “Fire” and “Active” to buttons or anything you like to fire at a specific location.
