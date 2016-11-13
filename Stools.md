@@ -110,7 +110,9 @@ This is a ramp for ring devices. Just spawn a ring & (sometimes) a controller on
 
 * * *
 
-_**Tech These STools are anything which isn’t an Energy Providing Device, Ramp or Weapon. They range from the Gate Bearing from SGU to the many Irises. Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
+## Tech:
+
+_**These STools are anything which isn’t an Energy Providing Device, Ramp or Weapon. They range from the Gate Bearing from SGU to the many Irises. Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
 
 * * *
 <a name="jamming"></a>
