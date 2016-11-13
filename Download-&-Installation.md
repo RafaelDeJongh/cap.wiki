@@ -1,12 +1,12 @@
 ### Contents
 
 *   [Introduction](#introduction)
-*   [Carters Addon Pack Install](#install)
-    *   [Steam Workshop](#workshop)
+*   [Carters Addon Pack Install](#carters-addon-pack-installation)
+    *   [Steam Workshop](#steam-workshop)
     *   [GitHub](#github)
-*   [Wiremod Install](#wiremod)
-    *   [Workshop](#wiremodworkshop)
-    *   [GitHub](#wiremodgithub)
+*   [Wiremod Install](#wiremod-installation)
+    *   [Workshop](#wiremod-steam-workshop)
+    *   [GitHub](#wiremod-github)
 *   [Spacebuild](#spacebuild)
 *   [Sidenotes](#sidenotes)
 
@@ -46,11 +46,11 @@ Alternatively, you could change the directory of where you want GitHub to downlo
 
 Wiremod is **REQUIRED** for this pack to function correctly, you can download it either via the Workshop or Github.
 
-### Steam Workshop
+### Wiremod Steam Workshop
 
 To download the Wiremod addon via workshop, simply click on the subscribe button from this workshop item: [http://steamcommunity.com/sharedfiles/filedetails/?id=160250458](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
-### GitHub
+### Wiremod GitHub
 
 To download the Wiremod Addon via GitHub, either click on the below "Clone in Desktop" or the "Download Zip" image to download the files via the Github Native Application or via a zip archive.
 
