@@ -25,7 +25,6 @@ All objects or entities that do not fit into the categories above.
 
 *** 
 
-<a name="AO"></a>
 ### Ancient Obelisk:
 
 The Ancient Obelisk is a device that teleports you through Stargates, it will automatically dial random Stargates and teleport you to there.
@@ -34,7 +33,6 @@ Place a minimum of 2 obelisk’s on 2 different Stargates to make this work, of 
 
 After 10-30sec the gate will be dialed and when connected you will be teleported to the Ancient obelisk near the receiving Stargate.
 
-<a name="APD"></a>
 *** 
 ### Anti Prior Device:
 
@@ -42,15 +40,13 @@ The Anti Prior Device is used in stargate to disable the powers of the Ori prior
 
 Spawn it and use the device (press E on it) and the light will begin to rotate, that’s how you know that it is on. In-Game, it stops other players from no-clipping within the range of the device.
 
-<a name="AC"></a>
 *** 
 ### Apple Core:
 
 Seen in Stargate Universe as a console to control the ship Destiny and some other functions like kino’s.
 
-In-game, it controls kino devices, acts as DHD and is wireble as a text screen.
+In-game, it controls kino devices, acts as DHD and is wireable as a text screen.
 
-<a name="AM"></a>
 *** 
 ### Arthur’s Mantle:
 
@@ -58,7 +54,6 @@ When the Ancient named Merlin de-ascended to fight the Ori, he created this devi
 
 In-game, Arthur’s Mantle works like in the series. If you start using it, you will be rendered invisible. No prop that you spawn when out-of-phase will be visible to others.
 
-<a name="AT"></a>
 *** 
 ### Asgard Teleporter:
 
@@ -68,7 +63,7 @@ To use:
 
 1\. Spawn a GPS (GPS1) near the console.  
 2\. Spawn a GPS (GPS2) somewhere else.  
-3\. Spwan a wire button (button1) on the asgard console near GPS1\.  
+3\. Spawn a wire button (button1) on the asgard console near GPS1\.  
 4\. Spawn a wire button (button2) near GPS2\.  
 5\. Wire ‘Origin [Vector]’ to GPS1\.  
 6\. Wire ‘Dest [Vector]’ to GPS2\.  
@@ -84,15 +79,13 @@ If you wish to send props, then:
 12\. Weld button3 to world.  
 13\. Turn on button 3, and props will be teleported (teleport them like you would teleport yourself). (Turn it off again, and it will stop teleporting props.)
 
-<a name="ATLT"></a>
 *** 
 ### Atlantis Transporter:
 
 The Atlantis Transporter, as seen in SGA is used to transport people around Atlantis. In Gmod, they work slightly like stargates or rings.
 You must give it an address, then, to teleport, click USE on the teleporter and it will open up a list of the other transporters.
-As with Stargates, these transpoters have the option to be blocked or made private.
+As with Stargates, these transporters have the option to be blocked or made private.
 
-<a name="BH"></a>
 ***
 ### Black Hole:
 
@@ -100,7 +93,6 @@ The Black Hole will eat everything and will become bigger with everything that i
 
 Spawn it and give it props or ents, it will suck up anything and just becomes bigger, be aware if you come to close to it you can be eaten as well.
 
-<a name="CFD"></a>
 ***
 ### CFD – Call Forwarding Device:
 
@@ -109,7 +101,6 @@ The one on P3X-584, which was the world Khalek was being kept, was reprogrammed 
 
 In-Game, when turned on, it sends people back to the Stargate with the outgoing wormhole.
 
-<a name="CSAST"></a>
 ***
 ### Communication Stone and Stone Tablet:
 
@@ -117,7 +108,6 @@ This is taken from the idea of the large Ancient com device, seen in SG-1 which 
 
 In-game, when 2 people touch a stone to the tablet, they switch bodies.
 
-<a name="DC"></a>
 ***
 ### Destiny Console:
 
@@ -125,7 +115,6 @@ This is the Destiny Console these are seen throughout the Destiny, and are used 
 
 In-game, it has numerous wire outputs, has a Kino screen, and can be used as a DHD.
 
-<a name="DT"></a>
 ***
 ### Destiny Timer (Count Down Clock):
 
@@ -135,7 +124,6 @@ Contrary to the show this timer leaves out hours & milliseconds, only showing mi
 
 In-game, it has to be wired to the Stargate to function like: Wire “minutes” & “seconds” to constant values.
 
-<a name="KAD"></a>
 ***
 ### Kino & Dispenser:
 
@@ -145,14 +133,12 @@ It’s feed can be accessed by using the kino control swep or the Destiny consol
 
 The dispenser can spawn a max of 4 kino devices to fly around with, if you don’t get the kino control equipped, than it will automatically give you one.
 
-<a name="LHP"></a>
 ***
 ### Lantean Holo Projector:
 
 The holo-projector as seen in SGA.
 In Gmod, lights will appear like a map of a galaxy, just step up to the pedestal. When you step down, they will go out.
 
-<a name="MALP"></a>
 ***
 ### M.A.L.P:
 
@@ -162,7 +148,6 @@ To use: left mouse button click will activate it and WSAD will drive it “or ot
 
 To stop using and walk around press right mouse button. Pressing “1” when controlling the MALP will switch it to camera view.
 
-<a name="MCD"></a>
 ***
 ### MCD – Molecular Construction Device:
 
@@ -174,7 +159,6 @@ Unlike the normal STools fitted with Garry’s Mod, the MCD built devices cannot
 
 It will take some time to build the item from scratch, so be patient. When nearing completion, the floating, unfinished item will descend onto the MCD, after which it will be completed and ready to use.
 
-<a name="SC"></a>
 ***
 ### Shield Core:
 
@@ -182,7 +166,6 @@ This is the shield core as seen in Stargate Universe onboard Destiny.
 
 Press E on the device to bring up the menu, then put the settings you want (colour, size, shape etc). After you have set the numpad toggle button, you can then press ok, and use the key you set to active the shield.
 
-<a name="SH"></a>
 ***
 ### Ship’s Hangar:
 
@@ -190,15 +173,13 @@ The Hangar is a place where you can spawn your ships and repair them.
 
 You can use this to spawn every small ship in it and when your ship is damaged fly in this hangar and it will repair the ship.
 
-<a name="SO"></a>
 ***
 ### Sodan Obelisk:
 
-This was a piece of ancient tech, adopted and used by the Sodan (a group of Jaffa, separated from the rest), which could transport them from the Stargate to thier settlement.
+This was a piece of ancient tech, adopted and used by the Sodan (a group of Jaffa, separated from the rest), which could transport them from the Stargate to their settlement.
 
 To use, touch 2 obelisks together. Then press the numbers you want to be the pass code, then click the pass button. After this, those numbers you chose will make the obelisk activate, and you will teleport to the other one.
 
-<a name="SIC"></a>
 ***
 ### Stargate Iris Computer:
 
@@ -206,7 +187,6 @@ This is the device which controls the SGC iris. In Gmod, it can be used to contr
 
 To use, spawn near a stargate with an iris. Then click E. The pop-up menu is pretty self-explanatory to allow you to assign GDO codes and iris auto-close functions.
 
-<a name="THD"></a>
 ***
 ### Telchak Healing Device:
 
