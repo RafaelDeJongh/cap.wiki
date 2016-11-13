@@ -54,9 +54,10 @@ We added these anti-piracy measures for the simple reason of avoiding bug report
 
 ## License 
 
-We are open developers and love to share our work, however we would like to ask anyone who would wants to remix, transform or build upon our material to first contact us asking permission before you would publish the modifications to avoid duplications or code incompatibility.
+We are open developers and love to share our work, however we would like to ask anyone who would wants to remix, transform or build upon our material to first contact us asking permission before you would publish the modifications to avoid duplications or code conflicts.
 
-<a href="http://creativecommons.org/licenses/by-nc-nd/4.0/" rel="license"><img src="https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png" alt="Creative Commons License" width="88" height="31" /></a>The Stargate Carter Addon Pack is licensed under a <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.</a>
+[![Creative Commons License](https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png)](http://creativecommons.org/licenses/by-nc-nd/4.0/)  
+The Stargate Carter Addon Pack is licensed under a [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.](http://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ### **You are free to:**
 
