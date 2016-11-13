@@ -10,11 +10,11 @@
 *   [Spacebuild](#spacebuild)
 *   [Sidenotes](#sidenotes)
 
-## Carters Addon Pack Installation
-
-### Introduction
+## Introduction
 
 After the great summer of 2013 we brought CAP slowly but in its entirety to the Steam Workshop! Now you can profit from automatic updates by simply subscribing to the collection.
+
+## Carters Addon Pack Installation
 
 ### Steam Workshop
 
