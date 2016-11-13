@@ -10,16 +10,16 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 
 ### Categories:
 
-* [Stargate Teleportation Systems](Stargate-Teleportation-Systems/): The different teleportation technology with their control systems.  
-* [The Vehicles](The-Vehicles/): The most known vehicles seen in Stargate, like the Puddle Jumper and the Death Glider.
-* [Weapon Devices](Weapon-Devices/): The weapon systems found in Stargate. From the Aschen defence systems, to the Dakara Superweapon.  
+* [Stargate Teleportation Systems](Stargate-Teleportation-Systems/): The different teleportation and control technologies.
+* [The Vehicles](The-Vehicles/): Various known vehicles like the Puddle Jumper and the Death Glider.
+* [Weapon Devices](Weapon-Devices/): The various weapon systems found in Stargate universe. 
 * [Player Weapons](Player-Weapons/): The Scripted Weapons such as the famous Staff weapon & Zat&#8217;nik&#8217;tel.  
-* [Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld personal shield.  
+* [Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld shield.  
 * [Miscellaneous](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.  
-* [STools](Stools/): All kinds of tools that are useful for creating contraptions or that can be used together with the Stargates.  
+* [STools](Stools/): All kinds of tools that are useful for creating contraptions or in combination with Stargates.  
 * [Extra](Extras/): Extra Features and Information.  
 * [FAQ](FAQ/): Frequently Asked Questions about the Carter&#8217;s Addon Pack.  
-* [Documentation](Documentation/): Documentation about the Carter&#8217;s Addon Pack wiremod functions, intenal lua hooks etc.
+* [Documentation](Documentation/): Documentation about the addons wiremod functions, internal lua hooks, etc...
 
 * * *
 
