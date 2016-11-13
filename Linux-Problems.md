@@ -1,4 +1,4 @@
-We've noticed that there are various problems with CAP on Linux distros. With this page we will try to list these problems and come up with a possible solution to fix this provided by the people who currently use a Linux distro to play with CAP on GMOD!
+We have noticed that there are various problems with CAP on Linux distros. With this page we will try to list these problems and come up with a possible solution to fix this provided by the people who currently use a Linux distro to play with CAP on GMOD!
 
 ## Sound Problems/Malfunctions
 
