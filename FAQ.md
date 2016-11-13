@@ -10,7 +10,7 @@ Just follow the instructions placed in the description and you&#8217;ll be ready
 
 #### How do I download and how do I install this addon?
 
-Detailed information about downloading and installation can be found on [the download page here.](Download-&-Installation)
+Detailed information about downloading and installation can be found on [the download page.](Download-&-Installation)
 
 #### Does this addon support older versions of Garry's Mod?
 
