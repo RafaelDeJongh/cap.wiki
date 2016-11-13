@@ -22,7 +22,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
   
 [STools](Stools/): All kinds of tools that are useful for creating contraptions or that can be used together with the Stargates.
   
-[Misc](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.
+[Miscellaneous](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.
   
 [Extra](Extras/): Extra Features and Information.
   
