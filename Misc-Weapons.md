@@ -28,7 +28,7 @@ In-Game, you must place it on a gate and it will stop the gate from dialing out,
 
 Controls:
 
-Left Click – Place Virus Chip On Gate
+Left Click – Place Virus Chip On Gate 
 E – Retrieve Virus Chip (when placed on gate)
 
 * * *
