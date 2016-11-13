@@ -70,7 +70,7 @@ The two spacebuild packs consists of one being the pack that has the Life Suppor
 
 To download the Spacebuild addon via the Workshop, simply click on the subscribe button from these workshop items:
 
-**Spacebuild [filedetails/?id=693838486](http://steamcommunity.com/sharedfiles/filedetails/?id=693838486)**
+**Spacebuild: [filedetails/?id=693838486](http://steamcommunity.com/sharedfiles/filedetails/?id=693838486)**
 
 **Spacebuild Enhancement Pack: [filedetails/?id=695227522](http://steamcommunity.com/sharedfiles/filedetails/?id=695227522)**
 
