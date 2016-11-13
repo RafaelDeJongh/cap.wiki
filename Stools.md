@@ -246,7 +246,7 @@ _**These are a selection of weapons from Stargate for use in Gmod items marked w
 
 * * *
 <a name="ashen_weapon"></a>
-### Aschen Defense System:X
+### Aschen Defense System: X
 
 The Aschen Defense System consists of several oval half-domes that will open fire if anyone approaches restricted areas, such as a Stargate. They emit red lasers that are strong enough to kill a man with several shots.
 
