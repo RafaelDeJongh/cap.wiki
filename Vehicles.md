@@ -17,6 +17,7 @@ The most known vehicles seen in Stargate, all of which are pilotable & have diff
 Death Gliders are Goa’uld fighter/bomber interceptor vessels capable of both atmospheric and space flight.
 They are armed with dual staff cannons and are crewed by two crewmen.
 They also sport inertial dampeners giving them an advantage over human made Earth fighters.
+
 Press Use once near the Death Glider to enter it.
 
 Default controls are:
@@ -25,6 +26,8 @@ Default controls are:
 * Left mouse button – fire dual staff cannons
 * Mouse wheel – roll
 * Mouse3 – reset roll
+
+* * *
 
 #### Destiny Shuttle:
 
@@ -40,6 +43,8 @@ Default controls are:
 * Left-Click – fire the energy weapons
 * Alt – toggle the shields
 * Backspace – triggers the self-destruct
+
+* * *
 
 #### F-302:
 
@@ -62,6 +67,8 @@ Default controls are:
 * Mouse wheel – roll
 * Mouse3 – reset roll
 
+* * *
+
 #### Gate Glider (Needle Threader):
 
 Needle Threaders are small, two-man Goa’uld vessels capable of traveling through a Stargate.
@@ -77,6 +84,8 @@ Default controls are:
 * Left mouse button – fire dual staff weapons
 * Mouse wheel – roll
 * Mouse3 – reset roll
+
+* * *
 
 #### Puddle Jumper:
 
@@ -109,6 +118,8 @@ To wire a jumper to acquire an automatic target lock, one must have a Target Fin
 
 Then simply wire “Target” on the Beacon Sensor to the “1” on the Target Finder.
 
+* * *
+
 #### Tel&#8217;tak (Goa&#8217;uld Cargo Ship):
 
 A Tel’tak is a small Goa’uld, Jaffa, Lucian Alliance and Tok’ra transport vessel, equipped with both sublight and hyperspace engines, as well as Goa’uld Transportation Rings, of course.
@@ -128,6 +139,8 @@ Default controls are:
 * ENTER – landing mode
 * R – engage hyperdrive
 * 1 – Toggle view perspective
+
+* * *
 
 #### Wraith Dart:
 
