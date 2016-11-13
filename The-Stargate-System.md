@@ -37,15 +37,11 @@ In GMod, the Stargates are used to dial other Stargates on a map, and after the 
   
 This is simply a Stargate dial helper, with many features. It will be explained later. Below is all the Stargates listed, and information about them.
 
-* * *
-
 #### SG-1 Stargate (Milky Way Stargate):
 
 SG-1, or Milky Way Gates, are the gates found in the Milky Way, created by the Ancient most likely somewhere in between their arrival to the Milky Way and their departure to the Pegasus Galaxy, or after their return to the Milky Way galaxy after the war with the Wraith.
 
 Can dial any other Stargate, and if placed on an SGC ramp, steam will erupt from the conductors preventing the gate from trembling severely while dialling.
-
-* * *
 
 #### Atlantis Stargate (Pegasus Stargate):
 
@@ -54,8 +50,6 @@ Built by the Ancient after their arrival in the Pegasus Galaxy, after fleeing th
 Blue chevrons instead of the orange ones the Milky Way gates use, its slow dial is faster than the Milky Way slow dial and the DHD/fast dial is slower than the Milky Way fast dial.
 
 Can be dialled from any other gate-class and can dial all gate-classes capable of receiving outbound wormholes.
-
-* * *
 
 #### Universe Stargate (Destiny-Class Stargate):
 
@@ -67,8 +61,6 @@ Universe gates can dial all other Destiny-Class gates normally with a 7 chevron 
 
 Universe Gates are range calculated when dialling out (locally), but can be dialled in (from another gate-class) from any distance.
 
-* * *
-
 #### Tollana Stargate:
 
 The Tollan Stargate was built by the Tollans on their new home world, Tollana, after fleeing there old planet, Tollan, because of a volcanic disaster, a result of an orbital shift.
@@ -77,15 +69,11 @@ The planet did not originally possess a Stargate, but with the help of the Nox, 
   
 The ingame Stargate is white with blue chevrons.
 
-* * *
-
 #### Infinity Stargate:
 
 Concept taken from the short-lived animated series called Stargate: Infinity.
   
 Although the kawoosh of this particular Stargate did not disintegrate matter in the animated series, it does in GMod.
-
-* * *
 
 #### Movie Stargate:
 
@@ -94,8 +82,6 @@ The first Stargate seen in the first Movie from 1994.
 The model is slightly different than the series like Stargates as you can see the main chevron locker and that in fact this gate doesn&#8217;t have chevron lights lit up when it&#8217;s being dialled.
   
 A nice addition to the Stargate collection made by AlexALX.
-
-* * *
 
 #### Orlin&#8217;s Minigate:
 
@@ -108,8 +94,6 @@ He then used it to travel to Velona to stop an SG Team to try to use the weapon,
 The Orlin Minigate is a Stargate without its own DHD, which can only dial out, hence it cannot receive inbound wormholes. 
   
 It has no visible chevrons, and after each use it must be cooled down in order to be used again, possibly due to the lack of naquadah it is also only able to sustain a wormhole for a short amount of time before shutting down.
-
-* * *
 
 #### Supergate:
 
@@ -125,21 +109,15 @@ DHD&#8217;s or Dial Home Devices, are the primary means of dialling a Stargate. 
   
 In Gmod, a DHD is used by pressing E on each symbol, before pressing the dial button in the centre. By aiming at the middle of a DHD, then pressing c, you can use the mouse to dial it, which is easier than pressing E to activate each symbol and moving the screen around. 
 
-* * *
-
 #### Off-world DHDs:
 
 Short for &#8220;Dial Home Device&#8221;, is used to dial any Stargate that is not connected to any kind of dialling computer.
 
 Currently included in CAP are the following off-world DHDs: SG-1 (Milky Way), SG-A (Atlantis), SGU (Universe [Concept]) and Infinity, and they all work the same way!
 
-* * *
-
 #### Atlantis City DHD:
 
 The DHD used in the city of Atlantis. This has additional buttons such as an iris control. There is no &#8216;#&#8217; symbol on this DHD, so when you get to the last symbol #, press the middle button to lock this symbol and open the Stargate. 
-
-* * *
 
 #### Concept Art DHD:
 
@@ -185,15 +163,11 @@ When a Universe Stargate connects to a universe Stargate within Stargate convar 
 
 When a Universe Stargate connects to a universe Stargate outside Stargate convar range &#8211; 8 chevrons used and address is: address; (123456), suffix (@) and point of origin; (#). Address (123456@#).
 
-* * *
-
 ### Wormhole Jump
 
 If an active Stargate has large amount of energy directed through it, there is a rare occurrence named a wormhole jump. As the name suggests, the Stargate dialled disconnects and the wormhole connects to another Stargate, closest to the one being dialled.
   
 To perform this action in-game, a user must detonate a Naquadah Bomb of a yield of 20-30 in close proximity of the dialling Stargate, or used a shaped charge directed at the Stargate. This action can be used on a Supergate. If a Stargate is placed near a Supergate, and the Stargate next to the Supergate is dialed and overloaded, then the energy will connect the outgoing wormhole to the Supergate.
-
-* * *
 
 ### Damaged Chevrons or DHD&#8217;s
 
@@ -211,21 +185,15 @@ They are most often used together with Ring Platforms (Ring Ramps) and Ring Dial
 
 The Rings work by giving each set of rings a specific name, or &#8220;code&#8221;, by pressing &#8220;Use&#8221; once aiming at them and then entering an address consisting of numbers only. <br /> Only one of the same number is allowed in every sequence, ie &#8220;1231&#8221; is not allowed. By simply hitting the &#8220;Dial&#8221; button on a ring panel (used to dial manually), or use a Ring Caller will make the targeted rings transport to the nearest set of rings.
 
-* * *
-
 #### Ancient Rings: 
 
 Presumably the original creators of Ring Technology, the Ancient rings differ from other rings by the fact that their panels have 1 through to 8 symbols on them. It can also trigger a energy weapon by entering a 4-digit secret code.
-
-* * *
 
 #### Goa&#8217;uld Rings:
 
 Goa&#8217;uld rings were mainly used as means of transportation from orbiting ships and from base to base.
   
 The Goa&#8217;uld Panel has 5 numerical buttons and the &#8220;Dial&#8221; button.
-
-* * *
 
 #### Ori Rings:
 
