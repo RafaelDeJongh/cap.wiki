@@ -20,7 +20,7 @@ They also sport inertial dampeners giving them an advantage over human made Eart
 
 Press Use once near the Death Glider to enter it.
 
-Default controls are:
+**Default controls:**
 
 * WASD – moves the Death Glider
 * Left mouse button – fire dual staff cannons
@@ -35,7 +35,7 @@ A shuttle used aboard the ancient ship the Destiny, it is armed with two potent 
 
 Press the use key near the front to enter.
 
-Default controls are:
+**Default controls:**
 
 * WASD – moves the Destiny Shuttle, W forward, A(strafe) left, D(strafe) right and S backwards
 * SPACE – ascend
@@ -53,7 +53,7 @@ Armed with AMRAAM rockets and railguns, they are launched from planet based base
 
 Press Use when standing on the F-302 to open the cockpit, then once it is open press Use again while standing over the cockpit to enter the vehicle.
 
-Default controls are:
+**Default controls:**
 
 * WASD – moves the F-302
 * R – select weapons
@@ -76,7 +76,7 @@ They are armed with dual staff weapons, was once used by General George Hammond 
 
 Press Use once near the Needle Threader to enter it.
 
-Default controls are:
+**Default controls:**
 
 * WASD – moves the Needle Threader, W forward, A(strafe) left, D(strafe) right, and S backwards
 * SPACE – ascend
@@ -94,7 +94,7 @@ They all have a small quantity of drones to use as offensive and defensive weapo
 
 Press Use when standing next to the controls inside the cockpit to enter the Jumper.
 
-The default controls while flying the jumper are:
+**Default controls:**
 
 * Shift – opens the drive pods
 * Q – opens the weapon pods(drive pods must be open)
@@ -125,9 +125,9 @@ Then simply wire “Target” on the Beacon Sensor to the “1” on the Target 
 A Tel’tak is a small Goa’uld, Jaffa, Lucian Alliance and Tok’ra transport vessel, equipped with both sublight and hyperspace engines, as well as Goa’uld Transportation Rings, of course.
 There have been examples of examples modified version of the Tel’tak to incorporate shields and a cloak.
 
-Press Use once near the Tel’tak's control interface to enter it.
+Press Use once near the Tel'tak's control interface to enter it.
 
-Default controls are:
+**Default controls:**
 
 * WASD – moves the Tel’tak, W forward, A(strafe) left, D(strafe) right, and S backwards
 * SPACE – ascend
@@ -149,7 +149,7 @@ Darts are also used to cull people, beaming aboard humans for which the Wraith t
 
 Press Use when standing next to the Dart to enter it.
 
-Default controls:
+**Default controls:**
 
 * WASD – moves the dart
 * Mouse1 – Fires energy/plasma weapon
