@@ -45,7 +45,9 @@
 
 ## Energy:
 
-_**These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!</span> If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
+_**These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!
+
+If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
 
 * * *
 <a name="asuran_zpm_hub"></a>
