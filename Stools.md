@@ -45,9 +45,9 @@
 
 ## Energy:
 
-_**These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!
+_**These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!**_
 
-If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
+_**If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
 
 * * *
 <a name="asuran_zpm_hub"></a>
@@ -85,7 +85,6 @@ Touch a ZPM on it & it will snap the ZPM into place. Then use E to make the ZPM 
 
 A ZPM, which can be put into a ZPM hub. Provides massive amounts of energy.
 
-* * *
 
 ## Ramps:
 
@@ -109,7 +108,6 @@ Both ramps animated/non-animated can be used by spawning a stargate directly ont
 
 This is a ramp for ring devices. Just spawn a ring & (sometimes) a controller onto a platform, & you are ready to go.
 
-* * *
 
 ## Tech:
 
@@ -241,7 +239,6 @@ Disables your weapons so that any offensive weapon cannot be used, when you try 
 
 As seen on Stargate Atlantis, the thing from the bottom of the wraith dart, sucks up and the spits out objects, NPC’s and players. Wire up or use the specified numpad buttons.
 
-* * *
 
 ## Weapons:
 
