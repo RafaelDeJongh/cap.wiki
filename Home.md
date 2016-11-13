@@ -499,6 +499,8 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 
 * * *
 
+## Credits
+
 ### Credits &#8211; Staff:
 
   * <span style="line-height: 13px;">AlexALX &#8211; Coding, The Group System, Fixes, Mapping</span>
