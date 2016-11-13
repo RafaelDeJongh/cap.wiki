@@ -3,23 +3,23 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
 ### Contents:
 
 * [AG-3](#ag-3)
-* Asgard Beam Weapon
-* Asuran Gate Weapon & Satellite
-* Dakara Superweapon
-* Destiny Main Weapon
-* Destiny Medium Turret
-* Destiny Small Turret
-* Drone Launcher
-* Gate Overloader
-* Horizon (Missile) Weapon Platform
-* MiniDrone Platform
-* Ori Beam Canon
-* Ori Satellite
-* Shaped Charge (Directional Bomb)
-* Ship Railgun
-* Stationary Railgun
-* Stationary Staff Weapon
-* Tollan Ion Cannon
+* [Asgard Beam Weapon](#asgard-beam-weapon)
+* [Asuran Gate Weapon & Satellite](#asuran-gate-weapon--satellite)
+* [Dakara Superweapon](#dakara-superweapon)
+* [Destiny Main Weapon](#destiny-main-weapon)
+* [Destiny Medium Turret](#destiny-medium-turret)
+* [Destiny Small Turret](#destiny-small-turret)
+* [Drone Launcher](#drone-launcher)
+* [Gate Overloader](#gate-overloader)
+* [Horizon (Missile) Weapon Platform](#horizon-missile-weapons-platform)
+* [MiniDrone Platform](#minidrone-platform)
+* [Ori Beam Canon](#ori-beam-cannon)
+* [Ori Satellite](#ori-satellite)
+* [Shaped Charge (Directional Bomb)](#shaped-charge-directional-bomb)
+* [Ship Railgun](#ship-railgun)
+* [Stationary Railgun](#stationary-railgun)
+* [Stationary Staff Weapon](#stationary-staff-weapon)
+* [Tollan Ion Cannon](#tollan-ion-cannon)
 
 ***
 
@@ -170,6 +170,16 @@ The Ship Railgun is used on most Tau’ri ships to combat fighter craft and vari
 To use the Ship Railgun, simply touch a chair to it and use Left-Click to fire, or use wire.
 
 To wire-control the Ship Railgun, wire “Fire” and “Active” on the Ship Railgun to the “1” on a Target Finder and “Entity” on the Railgun to “Entity” on the Target Finder for automatic firing mode. Likewise, wire “Vector” on the Railgun to “Vector” on a GPS and “Fire” and “Active” to some buttons or anything.
+
+***
+
+### Stationary Railgun:
+
+The Stationary Railgun was developed by the Tau’ri to defend Atlantis against Wraith attack, and has since then been used on many bases, for example Icarus Base. It fires solid projectiles at extreme velocities against enemy fighters and capital ships.
+
+To sit in the Stationary Railgun, press Use while standing next to the back end support.
+
+To control the Stationary Railgun once seated, use W, A, S and D to move the railgun and Space to fire.
 
 ***
 
