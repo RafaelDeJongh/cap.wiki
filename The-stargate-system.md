@@ -33,13 +33,9 @@ The Stargate, constructed by the Ancients millennia ago, is a device used to ena
   
 A large deadly kawoosh is emitted from the gate, before it contracts back into a &#8216;circle of standing water&#8217; which is then safe to step through, allowing instant transportation to a different planet.
   
-
-  
 In GMod, the Stargates are used to dial other Stargates on a map, and after the merge with Stargate; Group Systems, the way they work has become more realistic to how it was seen in the show. A VGUI menu on the Stargate can be opened by pressing E on the Stargate.
   
 This is simply a Stargate dial helper, with many features. It will be explained later. Below is all the Stargates listed, and information about them.
-  
-<br id="sg1" />
 
 #### SG-1 Stargate (Milky Way Stargate):
 
@@ -109,8 +105,6 @@ If energy gates are on, must be powered by enormous amounts of power like a blac
 
 DHD&#8217;s or Dial Home Devices, are the primary means of dialling a Stargate. There are all kinds of DHD&#8217;s, from the off-world DHD&#8217;s to the Atlantis City DHD.
   
-
-  
 In Gmod, a DHD is used by pressing E on each symbol, before pressing the dial button in the centre. By aiming at the middle of a DHD, then pressing c, you can use the mouse to dial it, which is easier than pressing E to activate each symbol and moving the screen around. 
 
 #### Off-world DHDs:
@@ -126,7 +120,6 @@ The DHD used in the city of Atlantis. This has additional buttons such as an iri
 #### Concept Art DHD:
 
 Working exactly as the other DHDs, this DHD was the original concept before Stargate: SG-1 began. The reasons why it was abandoned are pretty obvious: It is somewhat bulky and not user-friendly.
-
 
 ### Dialling Formulae and Other Stargate Features:
 
@@ -166,7 +159,6 @@ When a Universe Stargate connects to a universe Stargate within Stargate convar 
 
 When a Universe Stargate connects to a universe Stargate outside Stargate convar range &#8211; 8 chevrons used and address is: address; (123456), suffix (@) and point of origin; (#). Address (123456@#).
 
-
 ### Wormhole Jump
 
 If an active Stargate has large amount of energy directed through it, there is a rare occurrence named a wormhole jump. As the name suggests, the Stargate dialled disconnects and the wormhole connects to another Stargate, closest to the one being dialled.
@@ -177,17 +169,15 @@ To perform this action in-game, a user must detonate a Naquadah Bomb of a yield 
 
 A feature is included that allows DHD&#8217;s and Chevrons to be destroyed (can be disabled in convars). Even though a DHD is destroyed, the power source is still useable. When a chevron is destroyed, the gate is unusable. 
 
-
 ### Ring Technology:
 
 Ring transports are a technology that will transport anyone and anything inside the rings once activated to another set of rings.   
-
   
 Used by many races, among them the Goa&#8217;uld, who originally stole if from the Ancients, and are also used by the Ori.
   
 They are most often used together with Ring Platforms (Ring Ramps) and Ring Dialling Panels, and both the rings and panel will fit into the marked space of one if spawned on a ring platform.
 
-  The Rings work by giving each set of rings a specific name, or &#8220;code&#8221;, by pressing &#8220;Use&#8221; once aiming at them and then entering an address consisting of numbers only. <br /> Only one of the same number is allowed in every sequence, ie &#8220;1231&#8221; is not allowed. By simply hitting the &#8220;Dial&#8221; button on a ring panel (used to dial manually), or use a Ring Caller will make the targeted rings transport to the nearest set of rings.
+The Rings work by giving each set of rings a specific name, or &#8220;code&#8221;, by pressing &#8220;Use&#8221; once aiming at them and then entering an address consisting of numbers only. <br /> Only one of the same number is allowed in every sequence, ie &#8220;1231&#8221; is not allowed. By simply hitting the &#8220;Dial&#8221; button on a ring panel (used to dial manually), or use a Ring Caller will make the targeted rings transport to the nearest set of rings.
 
 #### Ancient Rings: 
 
