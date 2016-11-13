@@ -1,14 +1,14 @@
 ### Contents
 
-*   [Introduction](#introduction)
-*   [Carters Addon Pack Install](#carters-addon-pack-installation)
-    *   [Steam Workshop](#steam-workshop)
-    *   [GitHub](#github)
-*   [Wiremod Install](#wiremod-installation)
-    *   [Workshop](#wiremod-steam-workshop)
-    *   [GitHub](#wiremod-github)
-*   [Spacebuild](#spacebuild)
-*   [Sidenotes](#sidenotes)
+* [Introduction](#introduction)
+* [Carters Addon Pack Install](#carters-addon-pack-installation)
+ * [Steam Workshop](#steam-workshop)
+ * [GitHub](#github)
+* [Wiremod Install](#wiremod-installation)
+ * [Workshop](#wiremod-steam-workshop)
+ * [GitHub](#wiremod-github)
+* [Spacebuild](#spacebuild)
+* [Sidenotes](#sidenotes)
 
 ## Introduction
 
