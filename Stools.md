@@ -44,7 +44,7 @@
 
 * * *
 
-**Energy: These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!</span> If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)  **
+_**Energy: These STools are used either to provide energy, or house a ZPM/ZPM’s. THESE REQUIRE LIFE SUPPORT TO WORK (Provide Energy)!!!</span> If you want to use the ZPM’s or Naquadah Generators as just props, it is recommended you used the actual props instead or the entities because it is more stable to use when welding to other things (but of course will never provide any energy)**_
 
 * * *
 <a name="asuran_zpm_hub"></a>
@@ -60,13 +60,13 @@ Touch a ZPM on it & it will snap the ZPM into place. Then use E to make the ZPM 
 
 This is a ZPM hub like the one seen in Stargate Atlantis in the city of Atlantis. It can house 3 ZPM’s
 
-Touch a ZPM on it & it will snap the ZPM into place. Then use E to make the ZPM’s go down into the Hub & they will start glowing, thus it is ready to use. Must then be linked to a resource node.
+Touch a ZPM on it & it will snap the ZPM into place. Then use E to make the ZPM's go down into the Hub & they will start glowing, thus it is ready to use. Must then be linked to a resource node.
 
 * * *
 <a name="naq_gen_mks"></a>
-### Naquadah Genrator MK 1/2 STool
+### Naquadah Generator MK 1/2 STool
 
-Gives power to tech requiring it. Provides a descent amount of energy.
+Gives power to tech requiring it. Provides a decent amount of energy.
 
 * * *
 <a name="sgc_zpm_hub"></a>
@@ -84,13 +84,13 @@ A ZPM, which can be put into a ZPM hub. Provides massive amounts of energy.
 
 * * *
 
-### Ramps: A ramp can be chosen from a selection of Ramps in the STools menu. A Stargate or Ring device (and in some cases a DHD or Ring Panel) can be placed onto these to give them a nicer look and feel more like stargate  
+_**Ramps: A ramp can be chosen from a selection of Ramps in the STools menu. A Stargate or Ring device (and in some cases a DHD or Ring Panel) can be placed onto these to give them a nicer look and feel more like Stargate**_ 
 
 * * *
 <a name="anim_ramps"></a>
 ### Animated/Non-Animated Ramp STool:
 
-A tool allowing you to spawn/create ramps, just like the ones seen in stargate, such as the sgc’s ramp to the ramps seen off world like the one at Icarus’ base.
+A tool allowing you to spawn/create ramps, just like the ones seen in stargate, such as the sgc's ramp to the ramps seen off world like the one at Icarus’ base.
 
 The Animated ramp tool contains ramps that are animated i.e. they do something, such as spew steam or light up.
 
@@ -106,7 +106,7 @@ This is a ramp for ring devices. Just spawn a ring & (sometimes) a controller on
 
 * * *
 
-### Tech These STools are anything which isn’t an Energy Providing Device, Ramp or Weapon. They range from the Gate Bearing from SGU to the many Iris’s. Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!</span>  
+_**Tech These STools are anything which isn’t an Energy Providing Device, Ramp or Weapon. They range from the Gate Bearing from SGU to the many Irises. Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
 
 * * *
 <a name="jamming"></a>
@@ -118,7 +118,7 @@ This STool allows you to jam any Asgard transporters near this device, rendering
 <a name="braziers"></a>
 ### Brazier STool:
 
-This tool is to spawn lit braziers from the Gou’uld braziers to the Ori braziers.
+This tool is to spawn lit braziers from the Gou'uld braziers to the Ori braziers.
 
 They will give dynamic light to the environment.
 
@@ -128,7 +128,7 @@ Choose your brazier model and spawn it.
 <a name="stargate_cloaking"></a>
 ### Cloaking Field Generator STool: X</span>
 
-This can be used to genrate a cloaking field over props and entities.
+This can be used to generate a cloaking field over props and entities.
 
 Choose settings then turn it on and everything in the chosen radius will be cloaked. There is a out of phase option so that your props will be no-collided with anything but world.
 
@@ -224,7 +224,7 @@ A shield barrier, like the one seen that kept Tanith in his cell in the tok’ra
 
 * * *
 <a name="tollan_disabler"></a>
-### Tollan Weapon Diabler STool:
+### Tollan Weapon Disabler STool:
 
 Disables your weapons so that any offensive weapon cannot be used, when you try to get a weapon, it will go back to the physgun. Doesn’t work on NPC’s, more for use in multiplayer.
 
@@ -236,7 +236,7 @@ As seen on Stargate Atlantis, the thing from the bottom of the wraith dart, suck
 
 * * *
 
-### Weapons These are a selection of weapons from stargate for use in Gmod Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!  
+_**Weapons These are a selection of weapons from stargate for use in Gmod Items marked with an X after the title require energy IF LIFE SUPPORT IS INSTALLED!!!**_
 
 * * *
 <a name="ashen_weapon"></a>
