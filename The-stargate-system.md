@@ -25,8 +25,6 @@
 * [Goa&#8217;uld Rings](#gr)
 * [Ori Rings](#or)
 
-
-
 * * *
 
 ### Stargates:
