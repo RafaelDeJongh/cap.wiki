@@ -24,9 +24,9 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
 
 
 
-<hr id="ag-3" />
+<a id="ag-3" /></a>
 
-#### AG-3 Satellite:
+### AG-3 Satellite:<a id="ag-3" /></a>
 
 <div>
   <p>
@@ -42,7 +42,7 @@ The weapon systems found in Stargate. From the small Destiny Turret, to the powe
   </p>
 </div><hr id= "abw"/> 
 
-#### Asgard Beam Weapon:
+### Asgard Beam Weapon:
 
 <div>
   <p>
