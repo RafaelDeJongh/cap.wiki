@@ -10,6 +10,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 
 ### Categories:
 
+* [Download & Installation](Download-&-Installation/): All the information on how to download and install the addon.
 * [Stargate Teleportation Systems](Stargate-Teleportation-Systems/): The different teleportation and control technologies.
 * [The Vehicles](The-Vehicles/): Various known vehicles like the Puddle Jumper and the Death Glider.
 * [Weapon Devices](Weapon-Devices/): The various weapon systems found in Stargate universe. 
