@@ -1,4 +1,4 @@
-In this section you will find information about wiremod inputs and outputs on some cap devices. Information about wiremod expression2 functions you can look [here](expression2/), about chips [here](expression2-chips/). _Right now this section is under construction._
+In this section you will find information about wiremod inputs and outputs on some cap devices. Information about wiremod expression2 functions you can look [here](expression2/), about chips [here](expression2-chips/).
 
 * * *
 
