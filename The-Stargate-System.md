@@ -1,23 +1,23 @@
 ### Contents
 
 **[Stargates](#stargates)**
-* [SG-1 Stargate (Milky Way Stargate)](#sg1)
-* [Atlantis Stargate (Pegasus Stargate)](#sga)
-* [Universe Stargate (Destiny-Class Stargate)](#sgu)
-* [Tollana Stargate](#tolls)
-* [Infinity Stargate](#infs)
-* [Movie Stargate](#movs)
-* [Orlin&#8217;s Minigate](#orls)
-* [Supergate](#sup)
+* [SG-1 Stargate (Milky Way Stargate)](#sg-1-stargate-milky-way-stargate)
+* [Atlantis Stargate (Pegasus Stargate)](#atlantis-stargate-pegasus-stargate)
+* [Universe Stargate (Destiny-Class Stargate)](#universe-stargate-destiny-class-stargate)
+* [Tollana Stargate](#tollana-stargate)
+* [Infinity Stargate](#infinity-stargate)
+* [Movie Stargate](#movie-stargate)
+* [Orlin&#8217;s Minigate](#orlins-minigate)
+* [Supergate](#supergate)
 
-**[DHD&#8217;s (Dial Home Devices)](#dhd)**
-* [Off-world DHDs](#odhd)
-* [Atlantis City DHD](#cdhd)
-* [Concept Art DHD](#cadhd)
+**[DHD&#8217;s (Dial Home Devices)](#dhds-dial-home-devices)**
+* [Off-world DHDs](#off-world-dhds)
+* [Atlantis City DHD](#atlantis-city-dhd)
+* [Concept Art DHD](#concept-art-dhd)
 
-**[Dialling Formula and Other Stargate Features](#dfosf)**
-* [Dialling Formula](#dfosf)
-* [Wormhole Jump](#wormjump)
+**[Dialling Formula and Other Stargate Features](#dialling-formula-and-other-stargate-features)**
+* [Dialling Formula](#group-system-dialling-formula)
+* [Wormhole Jump](#wormhole-jump)
 * [Damaged Stargates](#desgate)
 
 **[Ring Technology](#rt)**
@@ -121,9 +121,9 @@ The DHD used in the city of Atlantis. This has additional buttons such as an iri
 
 Working exactly as the other DHDs, this DHD was the original concept before Stargate: SG-1 began. The reasons why it was abandoned are pretty obvious: It is somewhat bulky and not user-friendly.
 
-### Dialling Formulae and Other Stargate Features:
+### Dialling Formula and Other Stargate Features:
 
-**Group System Dialling Formulae**
+### Group System Dialling Formula
 
 There are 7 groups in the group menu; Milky Way (M@), Pegasus (P@), Ida (Asgard) (I@), Othala Galaxy (Asgard) (OT), Ori Galaxy (O@) and Universe (. The seventh is custom ([any other letter then those used]@). Only Universe gates can be universe class, and they can only have universe class. Universe gates have types. Seed Ship, Universe or Destiny (only one universe gate can have destiny class). Group system also contains local and blocked stargate features.
   
@@ -143,7 +143,7 @@ When a Universe Stargate connects to a universe Stargate within Stargate convar 
 
 When a Universe Stargate connects to a universe Stargate outside Stargate convar range &#8211; 8 chevrons used and address is: address; (123456), Universe type (U@#) and point of origin; (#). Address (123456U#).
 
-**Galaxy System Dialling Formulae**
+### Galaxy System Dialling Formula
 
 There are galaxy checkbox in stargate menu. Universe stargate havn&#8217;t this checkbox. Also dhd&#8217;s have ! instead 0 symbol, symbols @ and ! reserved for 8 and 9 chevrons dialing and cannot be used in address. Also in galaxy system there is no local or blocked stargate feature.
 
