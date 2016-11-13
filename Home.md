@@ -17,7 +17,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 * [Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld shield.  
 * [Miscellaneous](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.  
 * [STools](Stools/): Various tools that are useful for creating contraptions or in combination with Stargates.  
-* [Extra](Extras/): Extra Features and Information.  
+* [Extra](Extras/): Extra Features and Information like Gatespawners and ConVars.
 * [FAQ](FAQ/): Frequently Asked Questions about the Carter&#8217;s Addon Pack.  
 * [Documentation](Documentation/): Documentation about the addons wiremod functions, internal lua hooks, etc.
 
