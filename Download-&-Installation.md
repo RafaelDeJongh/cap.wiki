@@ -22,7 +22,7 @@ The only thing you have to do with the Steam Workshop Version of the Carter Addo
 
 Then simply press the button labeled "Subscribe to All" located under the description to subscribe to the entire collection.
 
-You now have successfully installed the Carter Addons Pack. But don&#8217;t get too hasty as you still require the wiremod addon. More information about this addon can be found in the Wiremod section below.
+You now have successfully installed the Carter Addons Pack. But do not get too hasty as you still require the wiremod addon. More information about this addon can be found in the Wiremod section below.
 
 **Sidenote:** For some Linux Distro users the fonts via Workshop still does not work, so for those they still require to download and install them system-wide manually. These fonts can be downloaded from: [https://github.com/RafaelDeJongh/cap_fonts](https://github.com/RafaelDeJongh/cap_fonts)
 
