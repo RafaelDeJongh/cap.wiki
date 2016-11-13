@@ -21,7 +21,7 @@ As the name suggests, the Asuran Pistol it the main handheld weapon used by the 
 
 It fires extremely powerful energy bolts capable of killing many NPC’s in close radius with one shot.
 
-Controls:  
+**Controls:**  
 Left Click – Fire Weapon
 
 * * *
@@ -36,7 +36,7 @@ It can also be used to call rings and activate a personal shield.
 
 In-Game, it has four settings; Push – Emits a wave to fling enemies backwards; Cook Brain – Emits a beam that cooks a brain; Call Nearest Rings; Open Ring Dial Menu.
 
-Controls:  
+**Controls:**  
 Left Click – Use Selected Setting  
 Right Click – Change Settings
 
@@ -51,7 +51,7 @@ It is the Jaffa weapon of choice, for killing anything within melee range.
 
 For scraping out enemy Jaffa’s symbiotes from their pouches, to killing those annoying mingebags on your favourite servers.  
 
-Controls:  
+**Controls:**  
 Left Click – Slash or Stab
 
 * * *
@@ -63,7 +63,7 @@ The Ori Staff Weapon is the standard weapon of the Ori foot-soldiers.
 It is as elegant as deadly, as one single hit can deal lethal damage.
 It is advised to aim away from one’s feet as the blast will probably kill, or severely disfigure the user as well.
 
-Controls:  
+**Controls:**  
 Left Click – Fire
 
 * * *
@@ -74,7 +74,7 @@ Little is known about this gun. It is used by Ronan Dex, and by the travellers, 
 
 In game, it is a brilliant little gun to use & it even has a stun setting.
 
-Controls:  
+**Controls:**  
 Left Click – Fire Gun  
 Right Click – Change Fire Mode (Kill/Stun)
 
@@ -86,7 +86,7 @@ The post season 3, standard issue, submachine gun for every off-world team.
 
 Extremely powerful and accurate.
 
-Controls:  
+**Controls:**  
 Left Click – Fire  
 Right Click – Scope Sight  
 Reload – Reloads the gun
