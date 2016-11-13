@@ -1,4 +1,4 @@
-* [Stargate Carter Pack Wiki](../)
+* [Stargate Carter Pack Wiki](../wiki/)
 * [Stargate Teleportation Systems](Stargate-Teleportation-Systems/)
 * [The Vehicles](The-Vehicles/)
 * [Weapon Devices](Weapon-Devices/)
