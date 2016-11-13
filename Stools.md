@@ -1,6 +1,6 @@
 ## Contents
 
-### [Energy](#energy)
+**[Energy](#energy)**
 
 * [Asuran ZPM Hub](#asuran_zpm_hub)
 * [Atlantis ZPM Hub](#atlantis_zpm_hub)
@@ -8,12 +8,12 @@
 * [SGC ZPM Hub](#sgc_zpm_hub)
 * [ZPM MK III](#zpm_mk3)
 
-### [Ramps](#ramps)
+**[Ramps](#ramps)**
 
 * [Animated/Non-Animated Ramps](#anim_ramps)
 * [Ring Ramps](#ring_ramps)
 
-### [Tech](#tech)
+**[Tech](#tech)**
 
 * [Asgard Transporter Beam Jammer](#jamming)
 * [Braziers](#braziers)
@@ -33,7 +33,7 @@
 * [Tollan Weapon Disabler](#tollan_disabler)
 * [Wraith Harvester](#wraith_harvester)
 
-### [Weapons](#weapons)
+**[Weapons](#weapons)**
 
 * [Aschen Defence System](#ashen_weapon)
 * [Drones](#drones)
