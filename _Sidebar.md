@@ -1,4 +1,5 @@
 * [Stargate Carter Pack Wiki](../wiki/)
+* [Download & Installation](Download---Installation/)
 * [Stargate Teleportation Systems](Stargate-Teleportation-Systems/)
 * [The Vehicles](The-Vehicles/)
 * [Weapon Devices](Weapon-Devices/)
