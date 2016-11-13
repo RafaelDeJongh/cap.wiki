@@ -2,16 +2,16 @@ These are the hostile weapons such as the well-known Staff Weapon and Zat’nik�
 
 ### Contents (Alphabetical Order)
 
-* [Asuran Pistol](#ap)
-* [Goa’uld Hand Device](#ghd)
-* [Jaffa Dagger](#jd)
-* [Ori Staff Weapon](#osw)
-* [Ronons Gun](#rg)
-* [SG FN P90](#P90)
-* [Staff Weapon](#sw)
-* [Wraith Blaster](#wb)
-* [Wraith Hands](#wh)
-* [Zat’nik’tel](#zat)
+* [Asuran Pistol](#asuran-pistol)
+* [Goa’uld Hand Device](#goauld-hand-device)
+* [Jaffa Dagger](#jaffa-dagger)
+* [Ori Staff Weapon](#ori-staff-weapon)
+* [Ronons Gun](#ronans-gun)
+* [SG FN P90](#sg-fn-p90)
+* [Staff Weapon](#staff-weapon)
+* [Wraith Blaster](#wraith-blaster-stunner-rifle)
+* [Wraith Hands](#wraith-hands)
+* [Zat’nik’tel](#zatniktel)
 
 * * *
 
