@@ -4,6 +4,7 @@ In this section you will find information about wiremod inputs and outputs on so
 
 ### Contents
 
+<a name="sg"></a>
 *   **Stargates**
     *   [General inputs and outputs](#sg)
     *   [SG1 and Infinity](#sg1)
