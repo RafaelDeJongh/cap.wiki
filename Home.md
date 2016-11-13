@@ -1,10 +1,18 @@
 # Welcome to the Stargate Carter Pack Wiki
 
-Stargate Carter Pack more commonly known as Carter&#8217;s Addon Pack or CAP is an addon for Garry&#8217;s mod that adds new content elements to the game, all based off the Stargate franchise from the 1994 film to the late Stargate Universe. Carter&#8217;s Addon Pack gives the most impressive array of Stargate elements for Garry&#8217;s Mod, allowing much more diversity & variations for Stargate gameplay in Garry&#8217;s Mod.
+Stargate Carter Pack more commonly known as Carter's Addon Pack or CAP is an addon for Garry's mod that adds new content elements to the game, all based off the Stargate franchise from the 1994 film to the late Stargate Universe. Carter's Addon Pack gives the most impressive array of Stargate elements for Garry's Mod, allowing much more diversity & variations for Stargate gameplay in Garry's Mod.
 
-CAP (Carter&#8217;s Addon Pack) covers many themes found in Stargate, such as Lantean technology, Asgard technology and many others, without forgetting the devices and weapons found and seen in the Stargate shows, which often became deadly threats or powerful assets to the people of Stargate Command, Atlantis and Destiny.
+CAP (Carter's Addon Pack) covers many themes found in Stargate, such as Lantean technology, Asgard technology and many others, without forgetting the devices and weapons found and seen in the Stargate shows, which often became deadly threats or powerful assets to the people of Stargate Command, Atlantis and Destiny.
 
-From piloting a starship to building bases, the Stargate Carter Pack provides players with great replayability, creativity, & even devices for machines.
+From piloting starships to building bases, the Stargate Carter Pack provides players with great replayability, creativity, and more!
+
+## The future and end of CAP!
+
+After many years, where lots of talented people came together to make this addon possible, where others supported the addon in their own way. We sadly had to announce the disbandment of the Carter Addon Pack's team on 11/12/2015. 
+
+With the disbandment of the team we made a decision to further extend the future of CAP and as a general Stargate addon for Garry's Mod. To make our content publicly available for others to remix, transform or build upon, to make adaptations of the addon or make a complete new Stargate Addon!
+
+This whole addon is from that day licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License. More information can be found on the [FAQ Licensing Page](https://github.com/RafaelDeJongh/cap/wiki/FAQ#license).
 
 * * *
 
@@ -14,12 +22,12 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 * [Teleportation Systems](Teleportation-Systems/): The different Stargate teleportation and control technologies.
 * [The Vehicles](The-Vehicles/): Various known vehicles like the Puddle Jumper and the Death Glider.
 * [Weapon Devices](Weapon-Devices/): The various weapon systems found in Stargate universe. 
-* [Player Weapons](Player-Weapons/): The Scripted Weapons such as the famous Staff weapon & Zat&#8217;nik&#8217;tel.  
-* [Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa&#8217;uld shield.  
-* [Miscellaneous](Miscellaneous/): All objects or entities that don&#8217;t fit into any of the above categories.  
+* [Player Weapons](Player-Weapons/): The Scripted Weapons such as the famous Staff weapon & Zat'nik'tel.  
+* [Misc Weapons](Misc-Weapons/): The Scripted non-hostile weapons like the Sodan cloak & Goa'uld shield.  
+* [Miscellaneous](Miscellaneous/): All objects or entities that don't fit into any of the above categories.  
 * [STools](Stools/): Various tools that are useful for creating contraptions or in combination with Stargates.  
 * [Extra](Extras/): Extra Features and Information like Gatespawners and ConVars.
-* [FAQ](FAQ/): Frequently Asked Questions about the Carter&#8217;s Addon Pack.  
+* [FAQ](FAQ/): Frequently Asked Questions about the Carter's Addon Pack.  
 * [Documentation](Documentation/): Documentation about the addons wiremod functions, internal lua hooks, etc.
 
 * * *
@@ -332,7 +340,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
     <td> Stargate & Ring Devices </td>
   </tr>
   <tr>
-    <td> Ronon&#8217;s Gun </td>
+    <td> Ronon's Gun </td>
     <td> Player Weapons </td>
   </tr>
   <tr>
@@ -480,7 +488,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
     <td> Stool &#8211; Weapons </td>
   </tr>
   <tr>
-    <td> Zat&#8217;nik&#8217;tel </td>
+    <td> Zat'nik'tel </td>
     <td> Player Weapons </td>
   </tr>
   <tr>
@@ -492,67 +500,67 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
 
 ## Credits
 
-### Credits &#8211; Staff:
+### Credits - Staff:
 
-  * <span style="line-height: 13px;">AlexALX &#8211; Coding, The Group System, Fixes, Mapping</span>
-  * Locutus_1 &#8211; Sounds
-  * Orrila &#8211; Wiki, site administration
-  * Rafaël De Jongh &#8211; Texturing, Shaders, Modeling, Uv-mapping, (V)GUI, Site Administrating
-  * Assassin21 &#8211; Code, Models
-  * Iziraider &#8211; Models, Textures
-  * Llapp &#8211; Code, SFX, Site Administrating
-  * Madman07 &#8211; Code, Models, Uv-mapping
-  * RononDex &#8211; Code &#8220;Ships and Model Clipping&#8221;
+  * AlexALX - Coding, The Group System, Fixes, Mapping
+  * Locutus_1 - Sounds
+  * Orrila - Wiki, site administration
+  * Rafaël De Jongh - Texturing, Shaders, Modeling, Uv-mapping, (V)GUI, Site Administrating
+  * Assassin21 - Code, Models
+  * Iziraider - Models, Textures
+  * Llapp - Code, SFX, Site Administrating
+  * Madman07 - Code, Models, Uv-mapping
+  * RononDex - Code &#8220;Ships and Model Clipping&#8221;
 
-### Credits &#8211; Contributions:
+### Credits - Contributions:
 
-  * Art Of War &#8211; P90 SWEP, Wraith Weapons
-  * Blazemann &#8211; Code
-  * fdinasty &#8211; VGUI &#8220;Concept HUDS, SGA Glyphs&#8221;
-  * Gmod4phun &#8211; Atlantis Door Frame
-  * Itbankrock &#8211; P90 World Model
-  * Lotus006 &#8211; Facepunch Forum Help
-  * MarkJaw &#8211; Modeling, Uv-mapping, Texturing
-  * Pac_187 &#8211; Texture Help/Base Textures
-  * ProgSys &#8211; Textures, Models
-  * Remus &#8211; TAC Compile
-  * Strelok &#8211; P90 Sounds
-  * THE DOCTOR &#8211; Illustrator Detail, Supergate Event Horizon
-  * Tiny &#8211; Models, Textures
-  * Zsigmond.daniel &#8211; Universe Event Horizon, Models
+  * Art Of War - P90 SWEP, Wraith Weapons
+  * Blazemann - Code
+  * fdinasty - VGUI &#8220;Concept HUDS, SGA Glyphs&#8221;
+  * Gmod4phun - Atlantis Door Frame
+  * Itbankrock - P90 World Model
+  * Lotus006 - Facepunch Forum Help
+  * MarkJaw - Modeling, Uv-mapping, Texturing
+  * Pac_187 - Texture Help/Base Textures
+  * ProgSys - Textures, Models
+  * Remus - TAC Compile
+  * Strelok - P90 Sounds
+  * THE DOCTOR - Illustrator Detail, Supergate Event Horizon
+  * Tiny - Models, Textures
+  * Zsigmond.daniel - Universe Event Horizon, Models
 
-### Credits &#8211; Pre-CAP:
+### Credits - Pre-CAP:
 
-  * aVoN &#8211; base codes of DHD, gates, ring panels, vehicles, bullets, tracers and much more
-  * BlackJack &#8211; help in the Facepunch thread
-  * BlackMac &#8211; help in the Facepunch thread
-  * Brophis &#8211; event horizon close texture
-  * Catdaemon &#8211; Base code for transport Rings and their Panels and wraith harvester
-  * Cebt &#8211; Tollana Gates, Power Node
-  * Col Sheppard &#8211; sounds
-  * Dav0r &#8211; first Stargate models
-  * DrFattyJr &#8211; Overloader, asuran beam, dakara, naquada bomb, ori cannon, personal shield and more code.
-  * Flyboi &#8211; help in Facepunch thread
-  * Ice D Angel &#8211; help in fp thread
-  * Jeremy &#8211; help in the Facepunch thread
-  * jdm12989 &#8211; original ZPM SENT
-  * JinTo &#8211; Custom Physic Library, inspired aVon with his gmod9 stargate
-  * KillerRabbit &#8211; first Stargate models
-  * Lantis &#8211; new stargate sg1/infinity/movie sounds
-  * LEETNOOB &#8211; NightVision for kino
-  * Lexi &#8211; Janus and Shield Doors Code
-  * madjawa &#8211; making out a world model out of the Zatniktel view model
-  * micropro &#8211; ancient shield generator device, first Stargate models
-  * miriam &#8211; made a worldmodel out of the hand device, first Stargate models
-  * PyroSpirit &#8211; Overloader, asuran beam, dakara, naquadah bomb, ori cannon, personal shield and more code.
-  * René (Stargate Fan) &#8211; sounds
-  * Roltzy &#8211; sodan cloaking device worldmodel
-  * RononDex &#8211; base codes of DHD, gates, ring panels, vehicles, bullets, tracers and much more&#8230;
-  * Rothon &#8211; original GDO code
-  * StargateTC: Legacy Team &#8211; Zatniktel Model
-  * Stargate: The Last Stand Team &#8211; Hand Device Model, Anubis Guard and Heavy Soldier Player Model (Vertical Game Studios)
-  * Shanjaq &#8211; Help in the Facepunch thread
-  * Trekkie0 &#8211; Help in the Facepunch thread
-  * Warkanum &#8211; Supergate Base Code
-  * WeltEnSTurm &#8211; Gravity Controller
-  * Zup &#8211; original gates model
+  * aVoN - base codes of DHD, gates, ring panels, vehicles, bullets, tracers and much more
+  * BlackJack - help in the Facepunch thread
+  * BlackMac - help in the Facepunch thread
+  * Brophis - event horizon close texture
+  * Catdaemon - Base code for transport Rings and their Panels and wraith harvester
+  * Cebt - Tollana Gates, Power Node
+  * Col Sheppard - sounds
+  * Dav0r - first Stargate models
+  * DrFattyJr - Overloader, asuran beam, dakara, naquada bomb, ori cannon, personal shield and more code.
+  * Flyboi - help in Facepunch thread
+  * Ice D Angel - help in fp thread
+  * Jeremy - help in the Facepunch thread
+  * jdm12989 - original ZPM SENT
+  * JinTo - Custom Physic Library, inspired aVon with his gmod9 stargate
+  * KillerRabbit - first Stargate models
+  * Lantis - new stargate sg1/infinity/movie sounds
+  * LEETNOOB - NightVision for kino
+  * Lexi - Janus and Shield Doors Code
+  * madjawa - making out a world model out of the Zatniktel view model
+  * micropro - ancient shield generator device, first Stargate models
+  * miriam - made a worldmodel out of the hand device, first Stargate models
+  * PyroSpirit - Overloader, asuran beam, dakara, naquadah bomb, ori cannon, personal shield and more code.
+  * René (Stargate Fan) - sounds
+  * Roltzy - sodan cloaking device worldmodel
+  * RononDex - base codes of DHD, gates, ring panels, vehicles, bullets, tracers and much more&#8230;
+  * Rothon - original GDO code
+  * StargateTC: Legacy Team - Zatniktel Model
+  * Stargate: The Last Stand Team - Hand Device Model, Anubis Guard and Heavy Soldier Player Model (Vertical Game Studios)
+  * Shanjaq - Help in the Facepunch thread
+  * Trekkie0 - Help in the Facepunch thread
+  * Warkanum - Supergate Base Code
+  * WeltEnSTurm - Gravity Controller
+  * Zup - original gates model
