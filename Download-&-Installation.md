@@ -48,7 +48,7 @@ Wiremod is **REQUIRED** for this pack to function correctly, you can download it
 
 ### Wiremod Steam Workshop
 
-To download the Wiremod addon via workshop, simply click on the subscribe button from this workshop item: [http://steamcommunity.com/sharedfiles/filedetails/?id=160250458](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
+To download the Wiremod addon via workshop, simply click on the subscribe button from this workshop item: [filedetails/?id=160250458](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
 ### Wiremod GitHub
 
