@@ -10,10 +10,13 @@
 * [Extra](Extras/)
 * [FAQ](FAQ/)
 * [Documentation](Documentation/)
- * [Wiremod Information](Wiremod/)
- * [Expression2 Functions](Expression2-Functions/)
- * [Expression2 Chips](Expression2-chips/)
- * [Starfall Functions](Starfall-Functions/)
- * [Internal lua](Lua-hooks/)
  * [CAP Error Codes](Error-codes/) 
+ * [Linux Problems](Linux-Problems/)
  * [How to translate CAP](How-to-translate-cap/)
+ * [Internal lua](Lua-hooks/)
+ * [Wiremod Information](Wiremod/)
+    * [Expression2 Functions](Expression2-Functions/)
+    * [Expression2 Chips](Expression2-chips/)
+    * [Starfall Functions](Starfall-Functions/)
+
+
