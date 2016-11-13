@@ -1,6 +1,6 @@
 #### How big is the complete addon?
 
-The Stargate Carter Addon Pack is around 1.9 GigaBytes (double the size if you use the github repository).
+The Stargate Carter Addon Pack is around 2 GigaBytes.
 
 #### Is this addon on the Steam Workshop?
 
