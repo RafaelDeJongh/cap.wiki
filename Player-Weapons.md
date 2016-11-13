@@ -1,6 +1,6 @@
 These are the hostile weapons such as the well-known Staff Weapon and Zat’nik’tel (or zat-gun) found in CAP. These are found in the Player Weapons section of the Stargate GMod tab. 
 
-### Contents (Alphabetical Order)
+### Contents
 
 * [Asuran Pistol](#asuran-pistol)
 * [Goa’uld Hand Device](#goauld-hand-device)
