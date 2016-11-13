@@ -13,7 +13,7 @@ This section contains documentation about Wiremod input and outputs on CAP devic
 * [Internal lua hooks/functions/variables](Lua-hooks/): information about internal CAP lua hooks for server owners and addon developers.  
 * [CAP Error Codes](Error-codes/): information about all cap Error Codes what can happens if something wrong.  
 * [How to translate CAP](How-to-translate-cap/): information about how to translate CAP to your language.
-* [Linux Problems][Linux-Problems/]: information regarding specific problems with Linux Distros. 
+* [Linux Problems](Linux-Problems/): information regarding specific problems with Linux Distros. 
 
 * * *
 
