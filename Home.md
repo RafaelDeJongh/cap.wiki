@@ -497,6 +497,7 @@ From piloting a starship to building bases, the Stargate Carter Pack provides pl
   </tr>
 </table>
 
+
 ## Credits
 
 ### Credits &#8211; Staff:
