@@ -38,7 +38,7 @@ Please do not post bug reports when you're opted into the Developers version of 
   
 5. If all of the above things don’t help resolve your problem, then please redirect yourself to the [Steam Support Forum](http://steamcommunity.com/sharedfiles/filedetails/discussions/180077636)
 
-#### I received the following error message: "The addon version file is corrupt." What should I do? {#corrupt}
+#### I received the following error message: "The addon version file is corrupt." What should I do?
 
 Double check if you names the folders correctly as in **cap** and **cap_resources**
 
