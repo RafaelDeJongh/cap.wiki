@@ -8,6 +8,8 @@
  * [Workshop](#wiremod-steam-workshop)
  * [GitHub](#wiremod-github)
 * [Spacebuild](#spacebuild)
+ * [Workshop](#spacebuild-steam-workshop)
+ * [GitHub](#spacebuild-github)
 * [Sidenotes](#sidenotes)
 
 ## Introduction
@@ -20,11 +22,11 @@ After the great summer of 2013 we brought CAP slowly but in its entirety to the 
 
 The only thing you have to do with the Steam Workshop Version of the Carter Addons Pack is go to the Steam Workshop Collection which can be found here: [filedetails/?id=180077636](http://steamcommunity.com/sharedfiles/filedetails/?id=180077636)
 
-Then simply press the button labeled "Subscribe to All" located under the description to subscribe to the entire collection.
+Then simply press the button labeled as "Subscribe to All" located under the description to subscribe to the entire collection.
 
-You now have successfully installed the Carter Addons Pack. But do not get too hasty as you still require the wiremod addon. More information about this addon can be found in the Wiremod section below.
+You now have successfully installed the Carter Addons Pack. But do not get too hasty as you still require the Wiremod addon. More information about this addon can be found in the Wiremod section below.
 
-**Sidenote:** For some Linux Distro users the fonts via Workshop still does not work, so for those they still require to download and install them system-wide manually. These fonts can be downloaded from: [https://github.com/RafaelDeJongh/cap_fonts](https://github.com/RafaelDeJongh/cap_fonts)
+**Side Note:** For some Linux Distro users the fonts via Workshop still does not work, so for those they still require to download and install them system-wide manually. These fonts can be downloaded from: [https://github.com/RafaelDeJongh/cap_fonts](https://github.com/RafaelDeJongh/cap_fonts)
 
 ### GitHub
 
@@ -48,11 +50,11 @@ Wiremod is **REQUIRED** for this pack to function correctly, you can download it
 
 ### Wiremod Steam Workshop
 
-To download the Wiremod addon via workshop, simply click on the subscribe button from this workshop item: [filedetails/?id=160250458](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
+To download the Wiremod addon via the Workshop, simply click on the subscribe button from this workshop item: [filedetails/?id=160250458](http://steamcommunity.com/sharedfiles/filedetails/?id=160250458)
 
 ### Wiremod GitHub
 
-To download the Wiremod Addon via GitHub, either click on the below "Clone in Desktop" or the "Download Zip" image to download the files via the Github Native Application or via a zip archive.
+To download the Wiremod Addon via GitHub, click on the url below where you will be linked to the Github Repository where you then can download the files as a .zip or clone it with the Native Github Application to your desktop.
 
 **WireMod: ([https://github.com/wiremod/wire](https://github.com/wiremod/wire))**
 
@@ -60,13 +62,25 @@ For more information on how to use the Wiremod addon in combination with CAP ple
 
 ## Spacebuild
 
-To make use of the energy system where entities such as the Stargates, Weapons and other items that use power, provided by ZPM's and Naquadah generators, you require to have the Spacebuild Addon. You can download it by following the GitHub pages below, either via the GitHub Native Application or via a .zip archive.
+To make use of the energy system where entities such as the Stargates, Weapons and other entities that use power, provided by ZPM's and Naquadah generators, you require to have the Spacebuild Addon. You can download it by following the Steam Workshop or GitHub pages below.
 
 The two spacebuild packs consists of one being the pack that has the Life Support system and is required for energy usage and two the Spacebuild Enhancement Pack, a pack that adds the ability to build and wire up flyable ships. While the enhancement pack is not required for the energy system, we do recommend it, as most servers that make use of Spacebuild together with CAP, also make use of the Enhancement Pack.
 
-Spacebuild: [https://github.com/SnakeSVx/spacebuild](https://github.com/SnakeSVx/spacebuild)
+## Spacebuild Steam Workshop 
 
-Spacebuild Enhancement Pack: [https://github.com/SnakeSVx/sbep](https://github.com/SnakeSVx/sbep)
+To download the Spacebuild addon via the Workshop, simply click on the subscribe button from these workshop items:
+
+**Spacebuild [filedetails/?id=693838486](http://steamcommunity.com/sharedfiles/filedetails/?id=693838486)**
+
+**Spacebuild Enhancement Pack: [filedetails/?id=695227522](http://steamcommunity.com/sharedfiles/filedetails/?id=695227522)**
+
+## Spacebuild Github
+
+To download the Spacebuild Addon via GitHub, click on the urls below where you will be linked to the Github Repository where you then can download the files as a .zip or clone it with the Native Github Application to your desktop.
+
+**Spacebuild: [https://github.com/SnakeSVx/spacebuild](https://github.com/SnakeSVx/spacebuild)**
+
+**Spacebuild Enhancement Pack: [https://github.com/SnakeSVx/sbep](https://github.com/SnakeSVx/sbep)**
 
 ## Sidenotes
 
