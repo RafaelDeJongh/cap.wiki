@@ -26,9 +26,9 @@ Some Garry's Mod languages can have the following format: "sv-se" so if this is 
 
 5\. The next step is to test your language in game. There are chances that the length of the sentences exceeds the menu/description so if this happens then you require to use different and shorter words. Make sure all the files works completely and that there are no errors at all or we might not accept it therefore test everything correctly and this also means not the main setting menu but also entities that use menu's like: the Asgard transporter, destiny timer, dakara weapon and so on. 
 
-6\. If you made sure everything is working as it should then upload the archive with all the files to any file hosting website of your choice and post the download link in [this thread](http://sg-carterpack.com/forums/topic/multi-language-support/). 
+6\. If you made sure everything is working as it should, then you can create a pull request in the CAP Github Repository which can be found here: [https://github.com/RafaelDeJongh/cap/pulls](https://github.com/RafaelDeJongh/cap/pulls)
 
-7\. If we checked out everything and all seems to work fine without any problems then it will be added to CAP in the next update in line.
+7\. After a language pull has been made, we on our side controlate the files to see if everything is working fine, and then we will add it to the next update from CAP.
 
 ### Updating an existing language
 
@@ -44,9 +44,9 @@ Some Garry's Mod languages can have the following format: "sv-se" so if this is 
 
 6\. The next step is to test your language in game. There are chances that the length of the sentences exceeds the menu/description so if this happens then you require to use different and shorter words. Make sure all the files works completely and that there are no errors at all or we might not accept it therefore test everything correctly and this also means not the main setting menu but also entities that use menu's like: the Asgard transporter, destiny timer, dakara weapon and so on. 
 
-7\. If you checked out everything and it all works without problems then upload the archive with all the files to any file hosting website of your choice and post the download link in [this thread](http://sg-carterpack.com/forums/topic/multi-language-support/). 
+7\. If you made sure everything is working as it should, then you can create a pull request in the CAP Github Repository which can be found here: [https://github.com/RafaelDeJongh/cap/pulls](https://github.com/RafaelDeJongh/cap/pulls)
 
-8\. If we checked out everything and all seems to work fine without any problems then it will be added to CAP in the next update in line.
+8\. After a language pull has been made, we on our side controlate the files to see if everything is working fine, and then we will add it to the next update from CAP.
 
 ### Useful console commands:
 
