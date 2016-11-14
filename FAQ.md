@@ -6,7 +6,7 @@ The Stargate Carter Addon Pack is around 2 GigaBytes.
 
 We brought the addon in its entirety to the workshop and put it into one collection for you to subscribe to: [Steam Workshop Collection](http://steamcommunity.com/sharedfiles/filedetails/?id=180077636)
 
-Just follow the instructions placed in the description and you&#8217;ll be ready to play with CAP!
+Just follow the instructions placed in the description and you'll be ready to play with CAP!
 
 ### How do I download and how do I install this addon?
 
@@ -16,15 +16,15 @@ Detailed information about downloading and installation can be found on [the dow
 
 Our addon is only supported with the latest version of Garry's Mod currently being Version 13. We did not make it backwards compatible because that would be too much work and a lot of workarounds for previous builds.
 
-If you still want to use Garry's Mod 10 for some reasons, then you can download rev 318 from the <a href="http://svn.code.sf.net/p/carterspack/code/?p=318" target="_blank">old svn link here</a>. We do NOT provide any support for this older version of Garry's Mod so we can NOT address any problems which may occur when playing with the old version of CAP and Garry's Mod.
+If you still want to use Garry's Mod 10 for some reasons, then you can download rev 318 from the [old svn link here](http://svn.code.sf.net/p/carterspack/code/?p=318). We do NOT provide any support for this older version of Garry's Mod so we can NOT address any problems which may occur when playing with the old version of CAP and Garry's Mod.
 
 ### Does this addon support the developers versions of Garry's Mod?
 
-CAP might not work a 100% correctly on the Developers version of Garry's Mod as in the Developers version various changes are being made and therefore errors and bugs may occur.
+CAP might not work a 100% correctly on the Developer's version of Garry's Mod as in the Developer's version various changes are being made and therefore errors and bugs may occur.
 
 We can only fix the error (if any at all) experienced in the Developer's version AFTER the updates has been applied on the regular version of Garry's Mod.
 
-Please do not post bug reports when you're opted into the Developers version of Garrys Mod.
+Please do not post bug reports when you're opted into the Developers version of Garry's Mod.
 
 ### What do I do if something doesn't work? The troubleshooting steps:
 
@@ -32,7 +32,7 @@ Please do not post bug reports when you're opted into the Developers version of 
   
 2. Uninstall/Disable all your addons and redownload/install ONLY CAP and Wire
   
-3. Uninstall your whole Garry’s Mod Installation (Deleting the whole garry’s mod folder located under the COMMON’s folder) Then install only CAP and Wire.
+3. Uninstall your whole Garry’s Mod Installation (Deleting the whole garry’s mod folder located under the COMMON folder) Then install only CAP and Wire.
   
 4. If it still doesn't work then try downloading our addon via our Github Repository to make sure it’s not a problem with the steam workshop version.
   
