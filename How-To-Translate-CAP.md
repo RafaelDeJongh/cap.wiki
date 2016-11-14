@@ -50,6 +50,9 @@ Some Garry's Mod languages can have the following format: "sv-se" so if this is 
 
 ### Useful console commands:
 
-sg_language_reload - reloads the language files. This is useful for debugging cap menus, but if you update the spawn menu you should restart the map. gmod_language - get/set GMOD language. sg_language - get/set Stargate language, after entering this enter sg_language_reload. CAP_Outdated - displays update checker message (displays for github users on update). 
-
-CAP_dxlevel - displays directx level warning message (for debug). CAP_debugerror - manually display all cap errors in motd window. You can also specify only one error by typing "CAP_debugerror 9". stargate_settings - opens cap settings menu.
+* sg_language_reload - reloads the language files. This is useful for debugging cap menus, but if you update the spawn menu you should restart the map. 
+* gmod_language - get/set GMOD language. 
+* sg_language - get/set Stargate language, after entering this enter sg_language_reload. 
+* CAP_Outdated - displays update checker message (displays for github users on update). 
+* CAP_dxlevel - displays directx level warning message (for debug). CAP_debugerror - manually display all cap errors in motd window. You can also specify only one error by typing "CAP_debugerror 9". 
+* stargate_settings - opens cap settings menu.
