@@ -6,6 +6,8 @@ CAP (Carter's Addon Pack) covers many themes found in Stargate, such as Lantean 
 
 From piloting starships to building bases, the Stargate Carter Pack provides players with great replayability, creativity, and more!
 
+If you like this project and would like to support it, you can by [Donating Here!](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=rafael_boba_fett%40msn%2ecom&lc=US&item_name=Carter%20Addon%20Pack&currency_code=EUR&bn=PP%2dDonationsBF%3adonate%2epng%3aNonHosted)
+
 ## The future and end of CAP!
 
 After many years, where lots of talented people came together to make this addon possible, where others supported the addon in their own way. We sadly had to announce the disbandment of the Carter Addon Pack's team on 11/12/2015. 
