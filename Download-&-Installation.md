@@ -36,7 +36,7 @@ An alternative would be to download the whole repository as a .zip file from Git
 
 **CAP ([https://github.com/RafaelDeJongh/cap](https://github.com/RafaelDeJongh/cap))**
 
-**CAP_Resources ([https://github.com/RafaelDeJongh/cap_resource](https://github.com/RafaelDeJongh/cap_resource))**
+**CAP_Resources ([https://github.com/RafaelDeJongh/cap_resources](https://github.com/RafaelDeJongh/cap_resources))**
 
 After downloading it via the GitHub Application, copy and paste these folders into your addons folder which is located in `"Steam\steamapps\**COMMON**\GarrysMod\garrysmod\addons"`.
 
