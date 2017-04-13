@@ -500,6 +500,32 @@ This hooks was created to control the actions of CAP devices. Most hooks should 
     </tr>
   </tbody>
 </table>
+<table>
+  <tbody>
+    <tr>
+      <td><b>StarGate.GateSpawner.Spawn</b></td>
+    </tr>
+    <tr>
+      <td>Arguments: classname, spawn info (table), protect</td>
+    </tr>
+    <tr>
+      <td>This hook called before spawn any entity by gatespawner. Return false for prevent spawn.</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <tbody>
+    <tr>
+      <td><b>StarGate.GateSpawner.SpawnPost</b></td>
+    </tr>
+    <tr>
+      <td>Arguments: entity, spawn info (table)</td>
+    </tr>
+    <tr>
+      <td>This hook called after entity is spawned by gatespawner and all data is applied.</td>
+    </tr>
+  </tbody>
+</table>
 
 <a name="func"></a> 
 ### Internal CAP special functions
