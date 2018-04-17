@@ -164,7 +164,7 @@ It will take some time to build the item from scratch, so be patient. When neari
 
 This is the shield core as seen in Stargate Universe onboard Destiny.
 
-Press E on the device to bring up the menu, then put the settings you want (colour, size, shape etc). After you have set the numpad toggle button, you can then press ok, and use the key you set to active the shield.
+Press E on the device (on the button if form of star) to bring up the menu, then put the settings you want (colour, size, shape etc). After you have set the numpad toggle button, you can then press ok, and use the key you set to active the shield.
 
 ***
 ### Ship’s Hangar:
